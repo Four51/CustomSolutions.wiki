@@ -10,7 +10,7 @@ A good practice in determining what **size and resolution of graphics you should
 ### Four51 Storefront Example
 Since we have already learned that newer Apple devices have _retina_ aka high resolution displays, we can make some basic deductions by comparing Four51’s Storefront Analytics to the same period last year. **As we can see below, iPad and iPhone user bases alone have grown 1300-2000%.**
 
-![Anayltics - Four51 Storefront](/Four51/CustomSolutions/wiki/images/ga-four51-storefront.jpg)
+![Anayltics - Four51 Storefront](/JennyJJ/CustomSolutions/wiki/images/ga-four51-storefront.jpg)
 
 #### * Adding High Resolution Display Tracking in Google Analytics
 
@@ -35,7 +35,7 @@ Source: http://www.creare.co.uk/track-retina-ga
 
 #### Recommended add to Four51Ctrl.js
 In <a target="_blank" href="https://support.google.com/analytics/answer/2790010?hl=en&ref_topic=6010376">Google Universal Analytics</a>, custom variables have been replaced with Custom Dimensions and Custom Metrics. 
-![Anayltics - Custom Dimension](/Four51/CustomSolutions/wiki/images/ga-custom-dimension.JPG)
+![Anayltics - Custom Dimension](/JennyJJ/CustomSolutions/wiki/images/ga-custom-dimension.JPG)
 ```
 <!-- based on new Google Universal Analytics (analytics.js)  -->
 var pixelRatio = (window.devicePixelRatio >= 1.5) ? "retina" : "normal";

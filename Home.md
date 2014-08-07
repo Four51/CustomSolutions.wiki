@@ -1,4 +1,4 @@
-![Vector vs. Raster](/Four51/CustomSolutions/wiki/images/four51.jpg)
+![Vector vs. Raster](/JennyJJ/CustomSolutions/wiki/images/four51.jpg)
 
 ### Welcome to the Custom Solutions wiki!
 
