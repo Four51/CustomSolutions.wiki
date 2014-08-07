@@ -1,6 +1,6 @@
 ![Vector vs. Raster](/Four51/CustomSolutions/wiki/images/four51.jpg)
 
-### Welcome to the Site Implementation wiki!
+### Welcome to the Custom Solutions wiki!
 
 #### Goals 
 A shared platform to exchange information that can be provided to our customers and user base.
