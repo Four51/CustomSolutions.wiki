@@ -1,9 +1,9 @@
 ## Four51 Carousel Guide
 This is a guide for anyone attempting to equip their OrderCloud 2.0 buyer site with a responsive image slider.
 
-To get started, you'll first have to include [fourfiveonecarousel.js](https://github.com/Four51/SiteImplementation/blob/master/Custom%20Solutions/FourfiveoneCarousel/fourfiveonecarousel.js) as a file override and reference it in the app's index.html file.
+To get started, you'll first have to include [fourfiveonecarousel.js](https://github.com/Four51/CustomSolutions/blob/master/Custom%20Solutions/FourfiveoneCarousel/fourfiveonecarousel.js) as a file override and reference it in the app's index.html file.
 
-Second, add the [fourfiveonecarousel.css](https://github.com/Four51/SiteImplementation/blob/master/Custom%20Solutions/FourfiveoneCarousel/fourfiveonecarousel.css) to a custom.css file override.
+Second, add the [fourfiveonecarousel.css](https://github.com/Four51/CustomSolutions/blob/master/Custom%20Solutions/FourfiveoneCarousel/fourfiveonecarousel.css) to a custom.css file override.
 
 That's all! Now you're free to use the carousel on any view in the app.
 

@@ -1,4 +1,4 @@
-![Vector vs. Raster](/Four51/SiteImplementation/wiki/images/four51.jpg)
+![Vector vs. Raster](/Four51/CustomSolutions/wiki/images/four51.jpg)
 
 ### Welcome to the Site Implementation wiki!
 
