@@ -6,7 +6,7 @@ To get started, you'll first have to include [productZoom.js](https://github.com
 ***
 ### Product Configuration
 
-##Static Product Setup
+####Static Product Setup
 Static specs will have to be added to the respective product. Certain "default" specs, which are specified below, need to be included, or the plugin will not work.
 If you are using the product zoom on a non-VBOSS product, the plugin uses the large image and thumbnail image for the product, so appropriate sized images should be used for best results.The static specs need to be created under a spec group called "ProductZoom".
 
@@ -18,7 +18,7 @@ The following properties are available. (Default values are provided, but they c
 * autoCircle: autoCircle
 * iZoom: iZoom
 
-##VBOSS Product Setup
+####VBOSS Product Setup
 You will need to do the following in addition to the normal setup if you are using product zoom with a VBOSS product.
 
 Extra static specs containing an image for the thumbnail variations will be needed. For example if you are varying your images based on the color, then you would create a variable spec called "Variation" with a label of "color", and then give it the respective color options. Below is an example of what your static specs would look like if you were varying based on color. Note, your static spec group name needs to be called "Variation", and the static spec values need to match the options you set up in your variable spec.
