@@ -3,15 +3,21 @@ This is a guide for anyone attempting to setup a product with zoom capabilites.
 
 To get started, you'll first have to include [productZoom.js](https://github.com/JennyJJ/CustomSolutions/blob/master/ProductZoom/productZoom.js) as a directive file override and reference it in the app's index.html file.
 
-Second, add the [fourfiveonecarousel.css](https://github.com/Four51/CustomSolutions/blob/master/Custom%20Solutions/FourfiveoneCarousel/fourfiveonecarousel.css) to a custom.css file override.
-
-That's all! Now you're free to use the carousel on any view in the app.
-
 ***
-### What's in the file...
-Multiple directives are included from the [angular-carousel](https://github.com/revolunet/angular-carousel) module created by [Mr. Julien Bouquillon](https://github.com/revolunet).  You will be using these to configure the functionality of your slider.
+### Product Configuration
 
-At the top of the file you will see the `customSlide` directive, which is used to streamline the process of customizing and maintaining various slide templates.
+Static specs will have to be added to the respective product. Certain "default" specs, which are specified below, need to be included, or the plugin will not work.
+The plugin uses the large image and thumbnail image for the product, so appropriate sized images should be used for best results.
+
+The following properties are available. (Default values are provided, but they can be changed for customization purposes):
+
+ Functionality     Spec Group        Spec Name        Spec Value
+-------------------------------------------------------------------------------------------------
+Tint color 	     ProductZoom       tintClr		    black  (string, required spec)
+Tint opacity	     ProductZoom       tintOpcty	    .025  (decimal number between 0-1, required spec)
+Fade time	         ProductZoom       fadeTm		    750 (number in milliseconds, required spec)
+AutoCircle	     ProductZoom       autoCircle	    autoCircle (any string is fine, delete spec to disable)
+InnerZoom	         ProductZoom       iZoom		    iZoom (any string is fine, delete spec to disable
 
 ### Setting up your custom Carousel
 For the sake of this tutorial, let's put the slider under the branding area, just above the catalog (at the top of `categoryView.html`. The very first element of your carousel will be an unordered list with the `rn-carousel` directive implemented as an attribute. We will cover the configurable options later.
