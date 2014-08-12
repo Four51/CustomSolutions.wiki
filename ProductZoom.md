@@ -3,7 +3,7 @@ This is a guide for anyone attempting to setup a product with zoom capabilites.
 
 To get started, you'll first have to include [productZoom.js](https://github.com/JennyJJ/CustomSolutions/blob/master/ProductZoom/productZoom.js) as a directive file override and reference it in the app's index.html file.
 
-So the file override path would look like this: js/directives/productzoom.js and you would reference that path in the index: `<script src="js/directives/productzoom.js" data-group="source"></script>`
+So the file override path would look like this: `js/directives/productzoom.js` and you would reference that path in the index: `<script src="js/directives/productzoom.js" data-group="source"></script>`
 
 ***
 ### Product Configuration
