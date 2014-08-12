@@ -21,7 +21,7 @@ The following properties are available. (Default values are provided, but they c
 #####VBOSS Product Setup
 You will need to do the following in addition to the normal setup if you are using product zoom with a VBOSS product.
 
-Extra static specs containing an image for the thumbnail variations will be needed. For example if you are varying your images based on the color, then you would create a variable spec called "Variation" with a label of "color", and then give it the respective color options. Note, your static spec group name needs to be called "Variation", and the static spec values need to match the options you set up in your variable spec.
+Extra static specs containing an image for the thumbnail variations will be needed. For example if you are varying your images based on the color, then you would create a variable spec called "Variation" with a label of "color", and then give it the respective color options. Note, your static spec group name needs to be called "Variation", and the static spec names need to match the option names you set up in your variable spec. (in this example, Red, Blue, etc.)
 
 Also, you will need to make sure that the images you set up within each variant are larger than the images you set in you static specs.
 
