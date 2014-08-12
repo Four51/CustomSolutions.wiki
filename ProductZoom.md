@@ -11,13 +11,13 @@ The plugin uses the large image and thumbnail image for the product, so appropri
 
 The following properties are available. (Default values are provided, but they can be changed for customization purposes):
 
- Functionality     Spec Group        Spec Name        Spec Value
--------------------------------------------------------------------------------------------------
-Tint color 	     ProductZoom       tintClr		    black  (string, required spec)
-Tint opacity	     ProductZoom       tintOpcty	    .025  (decimal number between 0-1, required spec)
-Fade time	         ProductZoom       fadeTm		    750 (number in milliseconds, required spec)
-AutoCircle	     ProductZoom       autoCircle	    autoCircle (any string is fine, delete spec to disable)
-InnerZoom	         ProductZoom       iZoom		    iZoom (any string is fine, delete spec to disable
+`// Functionality     Spec Group        Spec Name        Spec Value
+//-------------------------------------------------------------------------------------------------
+//Tint color 	     ProductZoom       tintClr		    black  (string, required spec)
+//Tint opacity	     ProductZoom       tintOpcty	    .025  (decimal number between 0-1, required spec)
+//Fade time	         ProductZoom       fadeTm		    750 (number in milliseconds, required spec)
+//AutoCircle	     ProductZoom       autoCircle	    autoCircle (any string is fine, delete spec to disable)
+//InnerZoom	         ProductZoom       iZoom		    iZoom (any string is fine, delete spec to disable)`
 
 ### Setting up your custom Carousel
 For the sake of this tutorial, let's put the slider under the branding area, just above the catalog (at the top of `categoryView.html`. The very first element of your carousel will be an unordered list with the `rn-carousel` directive implemented as an attribute. We will cover the configurable options later.
