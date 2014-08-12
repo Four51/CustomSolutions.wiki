@@ -8,6 +8,7 @@
  * [Product Search Input](/JennyJJ/CustomSolutions/wiki/Product-Search-Input/)
  * [Large Address Customization](/JennyJJ/CustomSolutions/wiki/Large-Address-Customization/)
  * [Four51 Carousel](/JennyJJ/CustomSolutions/wiki/Four51-Carousel/)
+ * [ProductZoom](/JennyJJ/CustomSolutions/wiki/ProductZoom/)
 * **Product Detail Templates**
 * **Spec Forms**
 * **Image Specifications**
