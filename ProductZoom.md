@@ -25,7 +25,7 @@ You will need to do the following in addition to the normal setup if you are usi
 
 Extra static specs containing an image for the thumbnail variations will be needed. For example if you are varying your images based on the color, then you would create a variable spec called "Variation" with a label of "color", and then give it the respective color options. Note, your static spec group name needs to be called "Variation", and the static spec names need to match the option values you set up in your variable spec. (in this example, Red, Blue, etc.)
 
-Also, you will need to make sure that the images you set up within each variant are larger than the images you set in you static specs.
+Also, you will need to make sure that the images you upload within each variant are larger than the images you set in you static specs.
 
 ### Additional Setup
 User will have to create a new Product Detail Template and reference the directive within the "figure" tags: <productzoom lineitem="LineItem"></productzoom>
