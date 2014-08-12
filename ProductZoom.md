@@ -1,4 +1,4 @@
-## Four51 Carousel Guide
+## Four51 Product Zoom Guide
 This is a guide for anyone attempting to setup a product with zoom capabilites.
 
 To get started, you'll first have to include [productZoom.js](https://github.com/JennyJJ/CustomSolutions/blob/master/ProductZoom/productZoom.js) as a directive file override and reference it in the app's index.html file.
