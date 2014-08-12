@@ -1,5 +1,5 @@
 ## Four51 Carousel Guide
-This is a guide for anyone attempting to equip their OrderCloud 2.0 buyer site with a responsive image slider.
+This is a guide for anyone attempting to setup a product with zoom capabilites.
 
 To get started, you'll first have to include [fourfiveonecarousel.js](https://github.com/Four51/CustomSolutions/blob/master/Custom%20Solutions/FourfiveoneCarousel/fourfiveonecarousel.js) as a file override and reference it in the app's index.html file.
 
