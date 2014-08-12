@@ -1,4 +1,4 @@
-* [Home](/Four51/CustomSolutions/wiki/)
+* [Home](/JennyJJ/CustomSolutions/wiki/)
 * **Releases**
  * [SPA 1.1 - 8/29/14](/JennyJJ/CustomSolutions/wiki/Release-August-2014/)
 * **Code Snippets**
