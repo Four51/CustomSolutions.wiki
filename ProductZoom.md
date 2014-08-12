@@ -28,7 +28,7 @@ Extra static specs containing an image for the thumbnail variations will be need
 Also, you will need to make sure that the images you upload within each variant are larger than the images you uploaded in your static specs.
 
 ### Additional Setup
-User will have to create a new Product Detail Template and reference the directive within the "figure" tags: `<productzoom lineitem="LineItem"></productzoom>`
+User will have to create a new Product Detail Template and reference the directive within the "figure" tags using the following code: `<productzoom lineitem="LineItem"></productzoom>`
 
 >**Note:** The current plugin code will only be officially "licensed" when using the domain "four51ordercloud.com". If using this on TEST/QA/STAGING, it will still work, but will show as an "unlicensed JetZoom Product". If a new domain needs to set up for this plugin, it can be done from Four51's Star Plugins Account.
 
