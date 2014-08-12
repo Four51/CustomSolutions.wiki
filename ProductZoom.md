@@ -1,0 +1,117 @@
+## Four51 Carousel Guide
+This is a guide for anyone attempting to equip their OrderCloud 2.0 buyer site with a responsive image slider.
+
+To get started, you'll first have to include [fourfiveonecarousel.js](https://github.com/Four51/CustomSolutions/blob/master/Custom%20Solutions/FourfiveoneCarousel/fourfiveonecarousel.js) as a file override and reference it in the app's index.html file.
+
+Second, add the [fourfiveonecarousel.css](https://github.com/Four51/CustomSolutions/blob/master/Custom%20Solutions/FourfiveoneCarousel/fourfiveonecarousel.css) to a custom.css file override.
+
+That's all! Now you're free to use the carousel on any view in the app.
+
+***
+### What's in the file...
+Multiple directives are included from the [angular-carousel](https://github.com/revolunet/angular-carousel) module created by [Mr. Julien Bouquillon](https://github.com/revolunet).  You will be using these to configure the functionality of your slider.
+
+At the top of the file you will see the `customSlide` directive, which is used to streamline the process of customizing and maintaining various slide templates.
+
+### Setting up your custom Carousel
+For the sake of this tutorial, let's put the slider under the branding area, just above the catalog (at the top of `categoryView.html`. The very first element of your carousel will be an unordered list with the `rn-carousel` directive implemented as an attribute. We will cover the configurable options later.
+
+```HTML
+<!--top of categoryView.html-->
+<ul rn-carousel>
+   <!--empty-->
+</ul>
+```
+####Implementing `customSlide`
+The `customSlide` directive requires only one attribute to function properly. This is the `template-name` attribute. For the first slide, create a basic HTML template on the OrderCloud 2.0 tab under the file overrides section for the site you're working on.
+
+The path for the file override must begin with `partials/SlideTemplates/`.  Name the template anything you like, as long as the HTML file extension follows suit. For example:
+
+File override path:
+`partials/SlideTemplates/customslideone.html`
+
+File override (custom slide template) example:
+```HTML
+<h1>Custom Slide Test</h1>
+<p>Subtext subtext subtext</p>
+```
+Now let's return to the `categoryView.html` and add our `customSlide` directive to the HTML.
+```HTML
+<!--top of categoryView.html-->
+<ul rn-carousel>
+   <custom-slide
+        template-name="'customslideone'">
+   </custom-slide>
+</ul>
+```
+Notice we had to put two sets of quotes when setting the `template-name` attribute. The value for `template-name` should be the exact same as the name of the file you just added to the file overrides section under the OrderCloud 2.0 tab.
+
+At this point, our custom slide template will be visible on the page! Go ahead and check to see if you can see the first slide of the carousel.
+
+Given that we are creating a slider, add a few more file overrides for a second and third custom template while including a new `customSlide` element inside your carousel for each. Be sure to reference the correct `template-name`.
+
+```HTML
+<ul rn-carousel>
+   <custom-slide
+        template-name="'customslideone'">
+   </custom-slide><custom-slide
+        template-name="'customslidetwo'">
+   </custom-slide><custom-slide
+        template-name="'customslidethree'">
+   </custom-slide>
+</ul>
+```
+>**!Important!** If you put a line break in your html between `customSlides` there will be a slight offset in the display of the slides. In order to keep everything looking correct, follow the structure laid out above.
+
+#### `rnCarousel` Options
+The following are attributes that can be added to the unordered list that wraps the custom slides.
+* `rn-carousel-control` - boolean true/false - Adds next and previous arrows to the carousel
+
+* `rn-carousel-indicator` - boolean true/false - Adds dot navigation to the bottom of the slider
+
+* `rn-carousel-auto-slide` - number - How long each slide should wait before proceeding to the next. If you leave this attribute off entirely, the slides will not autoslide.
+
+* `rn-carousel-pause-on-hover` - boolean true/false - This will pause the carousel's autoslide functionality when the user hovers over the carousel.
+
+**Example:** This carousel will have indicators and autoslide every 5 seconds:
+```HTML
+<ul rn-carousel rn-carousel-indicator="true" rn-carousel-auto-slide="5">
+   <custom-slide
+        template-name="'customslideone'">
+   </custom-slide><custom-slide
+        template-name="'customslidetwo'">
+   </custom-slide><custom-slide
+        template-name="'customslidethree'">
+   </custom-slide>
+</ul>
+```
+#### `customSlide` Options
+The following are attributes that can be added (in addition to `template-name` to each instance of `<custom-slide></custom-slide>`.
+
+* `bg-color` - Any valid CSS3 color value - This will give the slide a background color - _must be wrapped in quotes_
+
+* `bg-img` - URL - This will give the slide a background image that covers the entire slide - _must be wrapped in quotes_
+
+* `contain` - boolean true/false - This will limit the inner content of the slider to BootStrap 3.0s default container widths. The slide's background image and background color will remain fluid.
+
+
+**Example:**
+```HTML
+<ul rn-carousel rn-carousel-indicator="true" rn-carousel-auto-slide="5">
+   <custom-slide
+        template-name="'customslideone'"
+        bg-img="'https://www.imagesource.com/background.jpg'"
+        contain="true">
+   </custom-slide><custom-slide
+        template-name="'customslidetwo'"
+        bg-color="'blue'"
+        contain="true">
+   </custom-slide><custom-slide
+        template-name="'customslidethree'">
+   </custom-slide>
+</ul>
+```
+>**Note:** It is possible to use both bg-img and bg-color at the same time; however, unless the bg-img is somewhat transparent, the bg-color will not be visible.
+
+>**Note:** The third slide will remain the same as before.
+
