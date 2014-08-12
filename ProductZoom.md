@@ -23,6 +23,8 @@ You will need to do the following in addition to the normal setup if you are usi
 
 Extra static specs containing an image for the thumbnail variations will be needed. For example if you are varying your images based on the color, then you would create a variable spec called "Variation" with a label of "color", and then give it the respective color options. Note, your static spec group name needs to be called "Variation", and the static spec values need to match the options you set up in your variable spec.
 
+Also, you will need to make sure that the images you set up within each variant are larger than the images you set in you static specs.
+
 ### Setting up your custom Carousel
 For the sake of this tutorial, let's put the slider under the branding area, just above the catalog (at the top of `categoryView.html`. The very first element of your carousel will be an unordered list with the `rn-carousel` directive implemented as an attribute. We will cover the configurable options later.
 
