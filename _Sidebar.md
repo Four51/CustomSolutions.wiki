@@ -1,16 +1,22 @@
 * [Home](/JennyJJ/CustomSolutions/wiki/)
+
 * **Releases**
  * [SPA 1.1 - 8/29/14](/JennyJJ/CustomSolutions/wiki/Release-August-2014/)
+
 * **Code Snippets**
  * [Selection Field Buttons](/JennyJJ/CustomSolutions/wiki/Selection-Fields-as-Buttons/)
+
 * **Custom Solutions**
  * [Selection Field Image Selector](/JennyJJ/CustomSolutions/wiki/Custom-Image-Selector/)
  * [Product Search Input](/JennyJJ/CustomSolutions/wiki/Product-Search-Input/)
  * [Large Address Customization](/JennyJJ/CustomSolutions/wiki/Large-Address-Customization/)
  * [Four51 Carousel](/JennyJJ/CustomSolutions/wiki/Four51-Carousel/)
  * [ProductZoom](/JennyJJ/CustomSolutions/wiki/ProductZoom/)
+
 * **Product Detail Templates**
+
 * **Spec Forms**
+
 * **Image Specifications**
  * [Overview](/JennyJJ/CustomSolutions/wiki/Overview/)
  * [Understanding Graphic Types](/JennyJJ/CustomSolutions/wiki/Understanding-Graphic-Types/)
