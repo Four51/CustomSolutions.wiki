@@ -11,9 +11,9 @@ You need to have as many images in the static spec group as you do dropdown valu
 All of the styling and the templates are within the <a target="_blank" href="/Four51/CustomSolutions/blob/master/Custom%20Solutions/customimageselector.js">
 customimageselector.js</a> file.
 
->**Note:** IMPORTANT: A and B should be named the same.
+>**IMPORTANT:** A and B should be named the same.
 
-IMPORTANT: The spec names of B should reflect the drop down values for A.
+>**IMPORTANT:** The spec names of B should reflect the drop down values for A.
 
 ***
 
@@ -30,7 +30,7 @@ B is the name of the static spec group where your images are stored.
   </customimageselector>
 ```
 
-NOTE: You will have to exclude this spec in the <customselectionfield> directive with an ng-if="s.Name != 'A'" or else it will show up twice.
+>**Note:** You will have to exclude this spec in the <customselectionfield> directive with an ng-if="s.Name != 'A'" or else it will show up twice.
 
 ***
 
