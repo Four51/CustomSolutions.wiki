@@ -18,7 +18,7 @@
  * [High Resolution Displays] (/JennyJJ/CustomSolutions/wiki/High-Resolution-Displays/)
  * [Standard vs Hi-Res Displays] (/JennyJJ/CustomSolutions/wiki/Comparing-Display-Resolution/)
  * [Determining your Audience] (/JennyJJ/CustomSolutions/wiki/Determining-Your-Audience/)
- * [Putting it All Together] (/JennyJJ/CustomSolutions/wiki/Putting-it-all-Together/)
+
 * **Managing Images in OrderCloud 2.0**
  * [SSL, Hotlinking, and Mixed Content] (/JennyJJ/CustomSolutions/wiki/Mixed-Content/)
  * [Custom User Fields] (/JennyJJ/CustomSolutions/wiki/Custom-User-Fields/)
