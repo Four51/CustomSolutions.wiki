@@ -17,9 +17,9 @@ USE IN A REPEAT:
 A is the name of the spec you are replacing.
 B is the name of the static spec group where your images are stored.
 
-__IMPORTANT: A and B should be named the same.__
+**_IMPORTANT: A and B should be named the same._**
 
-__IMPORTANT: The spec names of B should reflect the drop down values for A.__
+**_IMPORTANT: The spec names of B should reflect the drop down values for A._**
 
 ```
 <div ng-repeat="s in LineItem.Specs">
@@ -38,9 +38,9 @@ DIRECTLY REFERENCING SPECS IN A SPEC FORM:
 A is the name of the spec you are replacing.
 B is the name of the static spec group where your images are stored.
 
-__IMPORTANT: A and B should be named the same.__
+**_IMPORTANT: A and B should be named the same._**
 
-__IMPORTANT: The spec names of B should reflect the drop down values for A.__
+**_IMPORTANT: The spec names of B should reflect the drop down values for A._**
 
 ```
 <div ng-repeat="s in LineItem.Specs">
