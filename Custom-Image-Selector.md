@@ -18,6 +18,7 @@ A is the name of the spec you are replacing.
 B is the name of the static spec group where your images are stored.
 
 __IMPORTANT: A and B should be named the same.__
+
 __IMPORTANT: The spec names of B should reflect the drop down values for A.__
 
 ```
@@ -38,6 +39,7 @@ A is the name of the spec you are replacing.
 B is the name of the static spec group where your images are stored.
 
 __IMPORTANT: A and B should be named the same.__
+
 __IMPORTANT: The spec names of B should reflect the drop down values for A.__
 
 ```
