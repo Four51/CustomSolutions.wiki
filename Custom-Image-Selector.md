@@ -11,15 +11,15 @@ You need to have as many images in the static spec group as you do dropdown valu
 All of the styling and the templates are within the <a target="_blank" href="/Four51/CustomSolutions/blob/master/Custom%20Solutions/customimageselector.js">
 customimageselector.js</a> file.
 
+**_IMPORTANT: A and B should be named the same._**
+
+**_IMPORTANT: The spec names of B should reflect the drop down values for A._**
+
 ***
 
 USE IN A REPEAT:
 A is the name of the spec you are replacing.
 B is the name of the static spec group where your images are stored.
-
-**_IMPORTANT: A and B should be named the same._**
-
-**_IMPORTANT: The spec names of B should reflect the drop down values for A._**
 
 ```
 <div ng-repeat="s in LineItem.Specs">
@@ -37,10 +37,6 @@ NOTE: You will have to exclude this spec in the <customselectionfield> directive
 DIRECTLY REFERENCING SPECS IN A SPEC FORM:
 A is the name of the spec you are replacing.
 B is the name of the static spec group where your images are stored.
-
-**_IMPORTANT: A and B should be named the same._**
-
-**_IMPORTANT: The spec names of B should reflect the drop down values for A._**
 
 ```
 <div ng-repeat="s in LineItem.Specs">
