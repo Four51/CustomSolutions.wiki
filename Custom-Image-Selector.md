@@ -16,8 +16,9 @@ customimageselector.js</a> file.
 USE IN A REPEAT:
 A is the name of the spec you are replacing.
 B is the name of the static spec group where your images are stored.
-IMPORTANT: A and B should be named the same.
-IMPORTANT: The spec names of B should reflect the drop down values for A.
+
+__IMPORTANT: A and B should be named the same.__
+__IMPORTANT: The spec names of B should reflect the drop down values for A.__
 
 ```
 <div ng-repeat="s in LineItem.Specs">
@@ -35,8 +36,9 @@ NOTE: You will have to exclude this spec in the <customselectionfield> directive
 DIRECTLY REFERENCING SPECS IN A SPEC FORM:
 A is the name of the spec you are replacing.
 B is the name of the static spec group where your images are stored.
-IMPORTANT: A and B should be named the same.
-IMPORTANT: The spec names of B should reflect the drop down values for A.
+
+__IMPORTANT: A and B should be named the same.__
+__IMPORTANT: The spec names of B should reflect the drop down values for A.__
 
 ```
 <div ng-repeat="s in LineItem.Specs">
