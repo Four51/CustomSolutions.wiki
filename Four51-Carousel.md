@@ -9,7 +9,7 @@ That's all! Now you're free to use the carousel on any view in the app.
 
 ***
 ### What's in the file...
-Multiple directives are included from the <a target="_blank" href="https://github.com/revolunet/angular-carousel>angular-carousel</a> module created by [Mr. Julien Bouquillon](https://github.com/revolunet).  You will be using these to configure the functionality of your slider.
+-Multiple directives are included from the [angular-carousel](https://github.com/revolunet/angular-carousel) module created by [Mr. Julien Bouquillon](https://github.com/revolunet).  You will be using these to configure the functionality of your slider.
 
 At the top of the file you will see the `customSlide` directive, which is used to streamline the process of customizing and maintaining various slide templates.
 
