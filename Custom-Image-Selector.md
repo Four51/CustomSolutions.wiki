@@ -14,6 +14,7 @@ customimageselector.js</a> file.
 >**Important:** 
 
 > A and B should be named the same.
+
 > The spec names of B should reflect the drop down values for A.
 
 ***
