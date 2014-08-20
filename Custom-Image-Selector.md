@@ -17,7 +17,7 @@ customimageselector.js</a> file.
 
 ***
 
-USE IN A REPEAT:
+### USE IN A REPEAT
 A is the name of the spec you are replacing.
 B is the name of the static spec group where your images are stored.
 
@@ -34,7 +34,7 @@ NOTE: You will have to exclude this spec in the <customselectionfield> directive
 
 ***
 
-DIRECTLY REFERENCING SPECS IN A SPEC FORM:
+### DIRECTLY REFERENCING SPECS IN A SPEC FORM
 A is the name of the spec you are replacing.
 B is the name of the static spec group where your images are stored.
 
