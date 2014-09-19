@@ -1,6 +1,6 @@
 * [Home](/Four51/CustomSolutions/wiki/)
 * **Releases**
- * [SPA 1.1 - TBD](/Four51/CustomSolutions/wiki/Release-August-2014/)
+ * [SPA 1.1 - 10/4/14](/Four51/CustomSolutions/wiki/Release-August-2014/)
 * **Code Snippets**
  * [Selection Field Buttons](/Four51/CustomSolutions/wiki/Selection-Fields-as-Buttons/)
 * **Custom Solutions**
