@@ -12,6 +12,7 @@
  * [Product Lightbox *](/Four51/CustomSolutions/wiki/Product-Lightbox/)
 * **File Override Solutions**
  * [Hide Category Tree](/Four51/CustomSolutions/wiki/Hide-Category-Tree/)
+ * [Hide AutoID Field *](/Four51/CustomSolutions/wiki/Hide-AutoID-Field/)
  * [Responsive Account Nav *](/Four51/CustomSolutions/wiki/Responsive-Account-Nav/)
 * **Product Detail Templates**
 * **Spec Forms**
