@@ -9,6 +9,9 @@ A shared platform to exchange information that can be provided to our customers 
 * Educate our customers on current standards and OrderCloud 2.0 best practices
 * Streamline the conversion process by developing minimum requirements
 
+#### Important Note
+If there is an asterisk next to the link on the right, the instructions are still in process.
+
 #### Requests
 If there is information you would like to see added to the wiki, email your request to spadev@four51.com.
 
