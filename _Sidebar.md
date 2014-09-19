@@ -11,6 +11,7 @@
  * [ProductZoom](/Four51/CustomSolutions/wiki/ProductZoom/)
 * **File Override Solutions**
  * [Hide Category Tree](/Four51/CustomSolutions/wiki/Hide-Category-Tree/)
+ * [Better Responsive Account Nav](/Four51/CustomSolutions/wiki/Better-Responsive-Account-Nav/)
 * **Product Detail Templates**
 * **Spec Forms**
 * **Image Specifications**
