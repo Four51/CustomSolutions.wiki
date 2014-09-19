@@ -10,7 +10,7 @@ The Account dropdown menu when on smaller viewports only shows the User Informat
 - contactus.html or contact.html **
 ```
 
-In the above files, add <accountnavigation /> under the panel-body div and above the alert paragraph. 
+In the above files, add ```<accountnavigation />``` under the panel-body div and above the alert paragraph. 
 ```
 <div class="panel-body">
    <accountnavigation />
