@@ -1,6 +1,6 @@
 * [Home](/Four51/CustomSolutions/wiki/)
 * **Releases**
- * [SPA 1.1 - 10/4/14](/Four51/CustomSolutions/wiki/Release-October-2014/)
+ * [SPA 1.1 - 10/4/14 *](/Four51/CustomSolutions/wiki/Release-October-2014/)
 * **Code Snippets**
  * [Selection Field Buttons](/Four51/CustomSolutions/wiki/Selection-Fields-as-Buttons/)
 * **Custom Solutions**
@@ -9,13 +9,13 @@
  * [Large Address Customization](/Four51/CustomSolutions/wiki/Large-Address-Customization/)
  * [Four51 Carousel](/Four51/CustomSolutions/wiki/Four51-Carousel/)
  * [ProductZoom](/Four51/CustomSolutions/wiki/ProductZoom/)
- * [Product Lightbox](/Four51/CustomSolutions/wiki/Product-Lightbox/)
+ * [Product Lightbox *](/Four51/CustomSolutions/wiki/Product-Lightbox/)
 * **File Override Solutions**
  * [Hide Category Tree](/Four51/CustomSolutions/wiki/Hide-Category-Tree/)
 * **Product Detail Templates**
 * **Spec Forms**
 * **Image Specifications**
- * [Overview](/Four51/CustomSolutions/wiki/Overview/)
+ * [Overview *](/Four51/CustomSolutions/wiki/Overview/)
  * [Understanding Graphic Types](/Four51/CustomSolutions/wiki/Understanding-Graphic-Types/)
  * [Resolution ( PPI / DPI )] (/Four51/CustomSolutions/wiki/Understanding-Resolution/)
  * [High Resolution Displays] (/Four51/CustomSolutions/wiki/High-Resolution-Displays/)
@@ -23,7 +23,7 @@
  * [Determining your Audience] (/Four51/CustomSolutions/wiki/Determining-Your-Audience/)
 * **Managing Images in OrderCloud 2.0**
  * [SSL, Hotlinking, and Mixed Content] (/Four51/CustomSolutions/wiki/Mixed-Content/)
- * [Custom User Fields] (/Four51/CustomSolutions/wiki/Custom-User-Fields/)
- * [Product Static Spec Fields] (/Four51/CustomSolutions/wiki/Product-Static-Spec-Fields/)
- * [Themes] (/Four51/CustomSolutions/wiki/Themes/)
- * [Minimum Requirements] (/Four51/CustomSolutions/wiki/Minimum-Requirements/)
+ * [Custom User Fields *] (/Four51/CustomSolutions/wiki/Custom-User-Fields/)
+ * [Product Static Spec Fields *] (/Four51/CustomSolutions/wiki/Product-Static-Spec-Fields/)
+ * [Themes *] (/Four51/CustomSolutions/wiki/Themes/)
+ * [Minimum Requirements *] (/Four51/CustomSolutions/wiki/Minimum-Requirements/)
