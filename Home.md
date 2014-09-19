@@ -5,7 +5,7 @@
 #### Goals 
 A shared platform to exchange information that can be provided to our customers and user base.
 
-* Provide Custom Solutions detail to the Four51 and user base
+* Provide Custom Solutions detail to Four51 and user base
 * Educate our customers on current standards and OrderCloud 2.0 best practices
 * Streamline the conversion process by developing minimum requirements
 
