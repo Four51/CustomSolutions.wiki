@@ -13,7 +13,7 @@ The Account dropdown menu when on smaller viewports only shows the User Informat
 
 In the above files, follow these steps.
 
-1. Update the panel-heading div to have conditional titles for xs,sm and md,lg displays. This example is based on the Contact Us partial. 
+1. Update the panel-heading div to have conditional titles for xs,sm or md,lg displays. This example is based on the Contact Us partial. 
 ```
 <div class="panel-heading">
    <h3 class="panel-title panel-primary visible-xs visible-sm">{{(user.Type == 'TempCustomer' ? 'Create' : 'My') + ' ' + ('Account' | r)}}</h3>
