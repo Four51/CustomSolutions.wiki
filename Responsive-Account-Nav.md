@@ -43,6 +43,3 @@ Update ```partials/accountNav.html``` with the following code:
     </span>
 </nav>
 ```
-
-### Contact Us
-When implementing this solution, keep in mind that using the Partials/Messages/contactus.html partial results in the Contact Us button not showing as active when you are on the page. 
