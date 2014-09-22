@@ -24,7 +24,7 @@ Replace ```<div class="container col-xs-12 app-loading-indicator-cell">``` with 
 }
 
 .app-loading-indicator-cell i {
-    ****color: #0c2a3a;
+    **color: #0c2a3a;**
     font-size: 24px;
     left: 49%;
     margin-top: -15px;
