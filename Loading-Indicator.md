@@ -8,38 +8,18 @@ When the .container-view is modified to not be the full width of the page, the l
 Replace ```<div class="container col-xs-12 app-loading-indicator-cell">``` with ```<div class="col-xs-12 app-loading-indicator-cell">``` removing the .container class
 
 ### Changing the default loading bar colors
-
+Add the following css definitions to the css/custom.css file and update your colors accordingly.
 ```
 .app-loading-indicator-cell {
     background-color: #e4f2f9;
-    bottom: 0;
-    left: 0;
-    opacity: 0.75;
-    padding: 10px 0;
-    position: absolute;
-    right: 0;
-    text-align: center;
-    top: 0;
-    z-index: 1029;
 }
 
 .app-loading-indicator-cell i {
-    **color: #0c2a3a;**
-    font-size: 24px;
-    left: 49%;
-    margin-top: -15px;
-    position: absolute;
-    top: 49%;
+    color: #0c2a3a;
 }
 
 .app-loading-indicator-cell p {
     background-color: #e4f2f9;
-    bottom: 0;
     color: #154964;
-    font-weight: 700;
-    left: 0;
-    position: absolute;
-    right: 0;
-    text-align: center;
 }
 ```
