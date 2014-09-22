@@ -2,7 +2,7 @@
 
 ## Override partials/controls/orderDetails.html
 
-### Don't show autoID text when the checkbox isn't shown
+### Don't show autoID text when checkbox isn't shown
 Replace  ```<span class="input-group-addon">``` with  ```<span ng-if="user.Permissions.contains('AllowAutoGenPOID')" class="input-group-addon">``` so that the Auto ID text area does not show when the checkbox for auto id doesn't show. 
 
 ### Order ID input field width
