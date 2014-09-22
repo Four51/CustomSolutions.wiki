@@ -4,11 +4,10 @@
 
 1.  Modify the original code with the modified code below so that the Auto ID text area does not show when the checkbox for auto id doesn't show. 
 
-**Original**
-
+#### Original
 ```<span class="input-group-addon">{{('Auto' | r) + ' ' + ('ID' | r) | xlat}}</span>``` 
 
-**Modified**
+#### Modified
 
  ```<span ng-if="user.Permissions.contains('AllowAutoGenPOID')" class="input-group-addon">{{('Auto' | r) + ' ' + ('ID' | r) | xlat}}</span>``` 
 
