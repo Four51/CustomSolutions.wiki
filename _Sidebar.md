@@ -13,7 +13,7 @@
 * **File Override Solutions**
  * [Hide Category Tree](/Four51/CustomSolutions/wiki/Hide-Category-Tree/)
  * [Hide AutoID Field](/Four51/CustomSolutions/wiki/Hide-AutoID-Field/)
- * [Loading Indicator *](/Four51/CustomSolutions/wiki/Loading-Indicator/)
+ * [Loading Indicator](/Four51/CustomSolutions/wiki/Loading-Indicator/)
  * [Responsive Account Nav *](/Four51/CustomSolutions/wiki/Responsive-Account-Nav/)
 * **Product Detail Templates**
 * **Spec Forms**
