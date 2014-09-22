@@ -1,6 +1,6 @@
 ### Hide the AutoID text when Checkout Behavior Permission 'Allow system-generated PO ID' is not selected
 
-## Override partials/controls/orderDetails.html
+##### Override partials/controls/orderDetails.html
 
 ### Don't show autoID text when checkbox isn't active
 Replace  ```<span class="input-group-addon">``` with  ```<span ng-if="user.Permissions.contains('AllowAutoGenPOID')" class="input-group-addon">``` so that the Auto ID text area does not show when the checkbox for auto id doesn't show. 
