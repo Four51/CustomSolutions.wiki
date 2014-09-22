@@ -1,1 +1,1 @@
-### Hide the AutoID text when 
+### Hide the AutoID text when Checkout Behavior Permission 'Allow system-generated PO ID' is not selected
