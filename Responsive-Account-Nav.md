@@ -11,7 +11,17 @@ The Account dropdown menu when on smaller viewports only shows the User Informat
 - partials/contact.html **
 ```
 
-In the above files, add ```<accountnavigation />``` under the panel-body div and above the alert paragraph. 
+In the above files, follow these steps.
+
+1. Update the panel-heading div to have conditional titles for xs,sm and md,lg displays. This example is based on the Contact Us partial. 
+```
+<div class="panel-heading">
+   <h3 class="panel-title panel-primary visible-xs visible-sm">{{(user.Type == 'TempCustomer' ? 'Create' : 'My') + ' ' + ('Account' | r)}}</h3>
+    <h3 class="panel-title panel-primary visible-md visible-lg">{{('Contact' | r) + ' ' + ('Us' | r)}}</h3>
+        </div>
+```
+
+2. Add ```<accountnavigation />``` under the panel-body div and above the alert paragraph. 
 ```
 <div class="panel-body">
    <accountnavigation />
