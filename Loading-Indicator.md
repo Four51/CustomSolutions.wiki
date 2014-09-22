@@ -9,4 +9,18 @@ Replace ```<div class="container col-xs-12 app-loading-indicator-cell">``` with 
 
 ### Changing the default loading bar colors
 
-```app-loading-indicator-cell```
+```
+.app-loading-indicator-cell {
+    background-color: #e4f2f9;
+    bottom: 0;
+    left: 0;
+    opacity: 0.75;
+    padding: 10px 0;
+    position: absolute;
+    right: 0;
+    text-align: center;
+    top: 0;
+    z-index: 1029;
+}
+
+```
