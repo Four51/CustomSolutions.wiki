@@ -16,5 +16,7 @@
     </span>
 ``` 
 
-### Replace ```<div class="input-group">``` with   ```<div class="col-sm-12 input-group">``` so that when AllowAutoGenPOID is not selected the input field is 100% width.
+### Order ID input field width
+
+Replace ```<div class="input-group">``` with   ```<div class="col-sm-12 input-group">``` so that when AllowAutoGenPOID is not selected the input field is 100% width.
 
