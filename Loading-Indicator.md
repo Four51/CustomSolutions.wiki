@@ -23,4 +23,23 @@ Replace ```<div class="container col-xs-12 app-loading-indicator-cell">``` with 
     z-index: 1029;
 }
 
+.app-loading-indicator-cell i {
+    color: #0c2a3a;
+    font-size: 24px;
+    left: 49%;
+    margin-top: -15px;
+    position: absolute;
+    top: 49%;
+}
+
+.app-loading-indicator-cell p {
+    background-color: #e4f2f9;
+    bottom: 0;
+    color: #154964;
+    font-weight: 700;
+    left: 0;
+    position: absolute;
+    right: 0;
+    text-align: center;
+}
 ```
