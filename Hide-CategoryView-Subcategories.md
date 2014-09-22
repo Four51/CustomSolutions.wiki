@@ -1,13 +1,10 @@
-# If a user wants to only show products for a category, but not the subcategories in the Category View
+# If a user wants to only show products for a category, but not the subcategories in the Category View.
 
-### Override partials/categoryView.html
+### Override partials/categoryList.html
 
-Remove or comment out the ```<categorylistview></categorylistview>``` directive in the last div. 
+Replace top div ng-show as shown below. 
 
 ```
-<div class="col-collapse" ng-class="{ 'col-md-8 col-md-offset-1': navStatus.visible }">
-    <!--<categorylistview></categorylistview>-->
-    <loadingindicator ng-show="productLoadingIndicator" title="{{'Please wait while we fetch all products' | r}}"/>
-    <productlistview></productlistview>
-</div>
+<!--<div class="panel-category-list panel-collapse" ng-show="currentCategory.SubCategories.length">-->
+<div class="panel-category-list panel-collapse" ng-show="isActive('catalog')">
 ```
