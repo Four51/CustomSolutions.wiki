@@ -16,9 +16,5 @@
     </span>
 ``` 
 
-2. Modify the surrounding div so that when AllowAutoGenPOID is not selected the input field is 100% width.
+### Replace ```<div class="input-group">``` with   ```<div class="col-sm-12 input-group">``` so that when AllowAutoGenPOID is not selected the input field is 100% width.
 
-#### Original
-```<div class="input-group">``` 
-#### Modified
- ```<div class="col-sm-12 input-group">```
