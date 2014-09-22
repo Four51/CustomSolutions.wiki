@@ -1,4 +1,4 @@
-### Better Responsive Account Navigation
+# Better Responsive Account Navigation
 
 The Account dropdown menu when on smaller viewports only shows the User Information button and pills. Use the following instructions to add responsive navigation for all children of account Nav.
 
@@ -33,3 +33,6 @@ Update ```partials/accountNav.html``` with the following code:
     </span>
 </nav>
 ```
+
+### Contact Us
+When implementing this solution, keep in mind that using the Partials/Messages/contactus.html partial results in the Contact Us button not showing as active when you are on the page. 
