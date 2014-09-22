@@ -1,4 +1,4 @@
-# If a user wants to only show products for a category, but not the subcategories in the Category View.
+# Only show products and not subcategories in the Category View
 
 ### Override partials/categoryList.html
 
