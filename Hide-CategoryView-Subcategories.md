@@ -2,4 +2,16 @@
 
 ### Override partials/categoryView.html
 
-Remove the ```<categorylistview></categorylistview>``` directive in the last div. 
+Remove or comment out the ```<categorylistview></categorylistview>``` directive in the last div. 
+
+```
+<div class="col-collapse" ng-class="{ 'col-md-8 col-md-offset-1': navStatus.visible }">
+
+        <!--<categorylistview></categorylistview>-->
+
+		<loadingindicator ng-show="productLoadingIndicator" title="{{'Please wait while we fetch all products' | r}}"/>
+
+        <productlistview></productlistview>
+
+    </div>
+```
