@@ -1,4 +1,4 @@
-### Hide the Category Tree (right nav) on the initial view
+### Hide the Category Tree (left nav) on the initial view
 
 Override the status variable from true to false in js/services/navService.js as follows:
 ```
