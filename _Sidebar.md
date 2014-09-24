@@ -11,6 +11,7 @@
  * [ProductZoom](/Four51/CustomSolutions/wiki/ProductZoom/)
  * [Product Lightbox *](/Four51/CustomSolutions/wiki/Product-Lightbox/)
 * **File Override Solutions**
+ * [Directory Structure](/Four51/CustomSolutions/wiki/File-Override-Directory-Structure/)
  * [Hide Category Tree](/Four51/CustomSolutions/wiki/Hide-Category-Tree/)
  * [Hide Category View Subcategories](/Four51/CustomSolutions/wiki/Hide-CategoryView-Subcategories/)
  * [Hide Category on Catalog](/Four51/CustomSolutions/wiki/Hide-Category-on-Catalog/)
