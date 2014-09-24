@@ -1,5 +1,9 @@
 ### Current Directory Structure for File Override-'in'
 _last updated 9/24/14 for release date 10/4/14_ 
+
+#### ROOT
+index.html
+
 #### css/
 custom.css
 
@@ -206,9 +210,54 @@ XLATTables.js
 
 
 #### partials/
+addressListView.html
 
+addressView.html
+
+branding.html
+
+cartPrintView.html
+
+cartView.html
+
+categoryList.html
+
+categoryTree.html
+
+categoryView.html
+
+checkOutView.html
+
+copyrightView.html
+
+errorView.html
+
+favoriteOrderListView.html
+
+messageListView.html
+
+messageView.html
+
+orderPrintView.html
+
+orderSearchView.html
+
+priceScheduleView.html
+
+productListView.html
+
+relatedProductsView.html
+
+reportsView.html
+
+searchView.html
+
+shortCartView.html
+
+userView.html
 
 #### partials/controls/
+
 
 
 
