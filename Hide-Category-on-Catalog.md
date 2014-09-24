@@ -1,6 +1,6 @@
 Create a File Override for partials/categoryList.html 
 
-Add ng-hide="{{c.Name === 'ExampleCategoryName'}}" to the following line:
+Add ng-hide="{{c.Name === 'ExampleCategoryName'}}" to the following line where 'ExampleCategoryName' is the Category Name(s) you wish to hide:
 
 ```
 <li class="col-lg-3 col-md-6 col-sm-6 col-xs-12" 
