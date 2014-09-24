@@ -6,7 +6,6 @@ index.html
 ***
 #### css/
 custom.css
-
 ***
 #### partials/
 addressListView.html
