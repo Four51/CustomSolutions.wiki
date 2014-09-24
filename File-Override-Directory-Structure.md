@@ -1,6 +1,5 @@
 ### Current Directory Structure for File Override-'in'
 _last updated 9/24/14 for release date 10/4/14_ 
-
 ***
 index.html
 ***
@@ -53,7 +52,7 @@ searchView.html
 shortCartView.html
 
 userView.html
-
+***
 #### partials/controls/
 accountNav.html
 
@@ -118,7 +117,22 @@ spendingAccounts.html
 staticspecs.html
 
 variantList.html
+***
+#### js/
+451.js
 
+app.js
+
+config.js
+
+filters.js
+
+four51consts.js
+
+interceptors.js
+
+routing.js
+***
 #### js/controllers/
 addressInputCtrl.js
 
@@ -181,22 +195,7 @@ shortProductViewCtrl.js
 specFormCtrl.js
 
 userEditCtrl.js
-
-#### js/
-451.js
-
-app.js
-
-config.js
-
-filters.js
-
-four51consts.js
-
-interceptors.js
-
-routing.js
-
+***
 #### js/directives/
 addressinput.js
 
@@ -267,10 +266,10 @@ reporting.js
 scrollposition.js
 
 shortCartView.js
-
+***
 #### js/factories/
 fileReader.js
-
+***
 #### js/services/
 accountsService.js
 
