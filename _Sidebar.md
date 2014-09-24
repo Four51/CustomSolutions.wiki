@@ -13,6 +13,7 @@
 * **File Override Solutions**
  * [Hide Category Tree](/Four51/CustomSolutions/wiki/Hide-Category-Tree/)
  * [Hide Category View Subcategories](/Four51/CustomSolutions/wiki/Hide-CategoryView-Subcategories/)
+ * [Hide Category on Catalog](/Four51/CustomSolutions/wiki/Hide-Category-on-Catalog/)
  * [Hide AutoID Field](/Four51/CustomSolutions/wiki/Hide-AutoID-Field/)
  * [Loading Indicator](/Four51/CustomSolutions/wiki/Loading-Indicator/)
  * [Add to Cart -> Catalog *](/Four51/CustomSolutions/wiki/Add-to-Cart-Return-to-Catalog/)
