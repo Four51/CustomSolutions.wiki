@@ -6,9 +6,13 @@ custom.css
 
 #### js/controllers/
 addressInputCtrl.js
+
 addressListCtrl.js
+
 addressViewCtrl.js
+
 approvalInputCtrl.js
+
 
 
 #### js/directives/
