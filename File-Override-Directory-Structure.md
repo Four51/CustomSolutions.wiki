@@ -1,8 +1,7 @@
 ### Current Directory Structure for File Override-'in'
-_last updated 9/24/14_
+_last updated 9/24/14 for release date 10/4/14_ 
 #### css/
 custom.css
-
 
 #### js/controllers/
 addressInputCtrl.js
@@ -67,10 +66,143 @@ specFormCtrl.js
 
 userEditCtrl.js
 
-#### js/directives/
+#### js/
+451.js
 
+app.js
+
+config.js
+
+filters.js
+
+four51consts.js
+
+interceptors.js
+
+routing.js
+
+#### js/directives/
+addressinput.js
+
+addToOrderSpecs.js
+
+alertShow.js
+
+approval.js
+
+approvalrulelist.js
+
+branding.js
+
+buttonredirect.js
+
+copyright.js
+
+creditcard.js
+
+customcheckboxfield.js
+
+customdatefield.js
+
+customfilefield.js
+
+customtimefield.js
+
+daterange.js
+
+giftcard.js
+
+imageonload.js
+
+inlineerror.js
+
+loadingindicator.js
+
+login.js
+
+match.js
+
+nav.js
+
+neworder.js
+
+orderapprovals.js
+
+orderbilling.js
+
+orderdetails.js
+
+ordershipping.js
+
+ordersummary.js
+
+ordertypeselector.js
+
+paymentselection.js
+
+printing.js
+
+product.js
+
+quantityfield.js
+
+reporting.js
+
+scrollposition.js
+
+shortCartView.js
+
+#### js/factories/
+fileReader.js
 
 #### js/services/
+accountsService.js
+
+addressListService.js
+
+analyticsService.js
+
+categoryService.js
+
+couponService.js
+
+errorService.js
+
+favoriteOrderService.js
+
+giftCardService.js
+
+messageListService.js
+
+navService.js
+
+orderConfigService.js
+
+orderSearchService.js
+
+productDisplayService.js
+
+productService.js
+
+reportsService.js
+
+resourceService.js
+
+savedCreditCardService.js
+
+securityService.js
+
+shipperService.js
+
+userService.js
+
+variantService.js
+
+whiteLabelService.js
+
+XLATService.js
+
+XLATTables.js
 
 
 #### partials/
