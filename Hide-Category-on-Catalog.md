@@ -1,3 +1,5 @@
+### Hide one or more categories on the Catalog (Products) view
+
 Create a File Override for partials/categoryList.html 
 
 Add ng-hide="{{c.Name === 'ExampleCategoryName'}}" to the following line where 'ExampleCategoryName' is the Category Name(s) you wish to hide:
