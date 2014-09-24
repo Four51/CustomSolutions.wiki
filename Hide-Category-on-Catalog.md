@@ -1,4 +1,4 @@
-### Hide one or more categories on the Catalog (Products) view
+### Hide one or more categories on the Catalog view
 
 Create a File Override for partials/categoryList.html 
 
