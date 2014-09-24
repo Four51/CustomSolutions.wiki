@@ -15,6 +15,7 @@
  * [Hide Category View Subcategories](/Four51/CustomSolutions/wiki/Hide-CategoryView-Subcategories/)
  * [Hide AutoID Field](/Four51/CustomSolutions/wiki/Hide-AutoID-Field/)
  * [Loading Indicator](/Four51/CustomSolutions/wiki/Loading-Indicator/)
+ * [Add to Cart - return to Catalog *](/Four51/CustomSolutions/wiki/Add-to-Cart-Return-to-Catalog/)
  * [Responsive Account Nav *](/Four51/CustomSolutions/wiki/Responsive-Account-Nav/)
 * **Product Detail Templates**
 * **Spec Forms**
