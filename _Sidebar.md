@@ -15,8 +15,8 @@
  * [Hide Category View Subcategories](/Four51/CustomSolutions/wiki/Hide-CategoryView-Subcategories/)
  * [Hide AutoID Field](/Four51/CustomSolutions/wiki/Hide-AutoID-Field/)
  * [Loading Indicator](/Four51/CustomSolutions/wiki/Loading-Indicator/)
- * [Add to Cart/Return to Catalog *](/Four51/CustomSolutions/wiki/Add-to-Cart-Return-to-Catalog/)
- * [Add to Cart/Stay on Page *](/Four51/CustomSolutions/wiki/Add-to-Cart-Stay-on-Page/)
+ * [Add to Cart/Return to Catalog](/Four51/CustomSolutions/wiki/Add-to-Cart-Return-to-Catalog/)
+ * [Add to Cart/Stay on Page](/Four51/CustomSolutions/wiki/Add-to-Cart-Stay-on-Page/)
  * [Responsive Account Nav *](/Four51/CustomSolutions/wiki/Responsive-Account-Nav/)
 * **Product Detail Templates**
 * **Spec Forms**
