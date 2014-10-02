@@ -21,13 +21,7 @@ In the above files, follow these steps.
         </div>
 ```
 
-2. Add ```<accountnavigation />``` under the panel-body div and above the alert paragraph. 
-```
-<div class="panel-body">
-   <accountnavigation />
-   <p class="alert alert-warning">You have no {{'Messages' | rl}} yet!</p>
-</div>
-```
+2. Add ```<accountnavigation />``` directly under the top section div. 
 
 Update ```partials/accountNav.html``` with the following code: 
 ```
