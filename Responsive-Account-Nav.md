@@ -7,8 +7,7 @@ The Account dropdown menu when on smaller viewports only shows the User Informat
 - userView.html
 - addressListView.html
 - partials/Messages/messageListView.html
-- partials/Messages/contactus.html or
-- partials/contact.html **
+- partials/Messages/contactus.html 
 ```
 
 In the above files, follow these steps.
