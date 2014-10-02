@@ -19,7 +19,7 @@
  * [Loading Indicator](/Four51/CustomSolutions/wiki/Loading-Indicator/)
  * [Add to Cart -> Catalog *](/Four51/CustomSolutions/wiki/Add-to-Cart-Return-to-Catalog/)
  * [Add to Cart -> Stay on Page *](/Four51/CustomSolutions/wiki/Add-to-Cart-Stay-on-Page/)
- * [Responsive Account Nav *](/Four51/CustomSolutions/wiki/Responsive-Account-Nav/)
+ * [Responsive Account Nav](/Four51/CustomSolutions/wiki/Responsive-Account-Nav/)
 * **Product Detail Templates**
 * **Spec Forms**
 * **Image Specifications**
