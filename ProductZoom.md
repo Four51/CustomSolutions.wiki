@@ -28,7 +28,7 @@ Extra static specs containing an image for the thumbnail variations will be need
 Also, you will need to make sure that the images you upload within each variant are larger than the images you uploaded in your static specs.
 
 ### Additional Setup
-User will have to create a new Product Detail Template and reference the directive within the "figure" tags using the following code. Also update the `<img>` tag to include the below `ng-show`: 
+User will have to create a new Product Detail Template and reference the directive within the `<figure>` tags using the following code. Also update the `<img>` tag to include the below `ng-show`: 
 ```
 <productzoom lineitem="LineItem"></productzoom>
 <img ng-show="LineItem.Product.Type=='VariableText' && LineItem.Variant" id="451_img_prod_lg" class="product-image-large img-responsive" ng-src="{{LineItem.Variant.PreviewUrl || LineItem.Variant.LargeImageUrl || LineItem.Product.LargeImageUrl}}" imageonload />
