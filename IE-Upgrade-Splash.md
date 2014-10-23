@@ -1,4 +1,4 @@
-### Add below code right before ending ``</head>`` tag including the comment tags
+### Add below code including the comment tags right before ending ``</head>`` tag
 
 ```
 <!--[if IE]>
@@ -27,7 +27,7 @@
 <![endif]-->
 ```
 ***
-### Wrap everything within ``<body></body>`` tags with below code to avoid IE errors tag including the comment tags 
+### Wrap everything within ``<body></body>`` tags with below code including the comment tags to avoid IE errors
 ```
 <body>
 <!--[if !IE]> -->
