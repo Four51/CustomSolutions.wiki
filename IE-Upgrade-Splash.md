@@ -1,4 +1,4 @@
-### Add below code right before ending </head> tag including the comment tags
+### Add below code right before ending ``</head>`` tag including the comment tags
 
 ```
 <!--[if IE]>
