@@ -1,4 +1,5 @@
-### Add below code right before ending </head> tag including the comment tags (IMPORTANT!)
+### Add below code right before ending </head> tag including the comment tags
+
 ```
 <!--[if IE]>
 <div style="position:absolute; top:0; left:0; right:0; bottom:0; background-position:center center; background-size:cover; background-repeat:no-repeat;">
@@ -25,8 +26,8 @@
 </div>
 <![endif]-->
 ```
-
-### Wrap everything within body tag with below code to avoid IE errors tag including the comment tags (IMPORTANT!)
+***
+### Wrap everything within body tag with below code to avoid IE errors tag including the comment tags 
 ```
 <body>
 <!--[if !IE]> -->
