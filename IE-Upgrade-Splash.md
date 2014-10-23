@@ -27,7 +27,7 @@
 <![endif]-->
 ```
 ***
-### Wrap everything within body tag with below code to avoid IE errors tag including the comment tags 
+### Wrap everything within ``<body></body>`` tags with below code to avoid IE errors tag including the comment tags 
 ```
 <body>
 <!--[if !IE]> -->
