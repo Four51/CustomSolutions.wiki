@@ -17,8 +17,6 @@
  * [Hide Category on Catalog](/Four51/CustomSolutions/wiki/Hide-Category-on-Catalog/)
  * [Hide AutoID Field](/Four51/CustomSolutions/wiki/Hide-AutoID-Field/)
  * [Loading Indicator](/Four51/CustomSolutions/wiki/Loading-Indicator/)
- * [Add to Cart -> Catalog *](/Four51/CustomSolutions/wiki/Add-to-Cart-Return-to-Catalog/)
- * [Add to Cart -> Stay on Page *](/Four51/CustomSolutions/wiki/Add-to-Cart-Stay-on-Page/)
  * [Responsive Account Nav](/Four51/CustomSolutions/wiki/Responsive-Account-Nav/)
  * [IE5-IE9 Upgrade Splash View](/Four51/CustomSolutions/wiki/IE-Upgrade-Splash/)
  * [Checkout/Shipping - Same Address for Billing](/Four51/CustomSolutions/wiki/Same-Address-Billing/)
