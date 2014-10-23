@@ -1,4 +1,6 @@
-### Add below code to partials/controls/addressInput.html underneath the div ``<div class="row create-address-type">``
+### Add a checkbox to Checkout - Shipping to save a new shipping address as the billing address
+
+#### Add below code to partials/controls/addressInput.html underneath the div ``<div class="row create-address-type">``
 ```
 <div class="row create-address-shipping">
    <div class="checkbox">
