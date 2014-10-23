@@ -21,6 +21,7 @@
  * [Add to Cart -> Stay on Page *](/Four51/CustomSolutions/wiki/Add-to-Cart-Stay-on-Page/)
  * [Responsive Account Nav](/Four51/CustomSolutions/wiki/Responsive-Account-Nav/)
  * [IE5-IE9 Upgrade Splash View](/Four51/CustomSolutions/wiki/IE-Upgrade-Splash/)
+ * [Checkout/Shipping - Same Address for Billing](/Four51/CustomSolutions/wiki/Same-Address-Billing/)
 * **Product Detail Templates**
 * **Spec Forms**
 * **Image Specifications**
