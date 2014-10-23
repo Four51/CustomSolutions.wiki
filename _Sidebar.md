@@ -19,7 +19,7 @@
  * [Loading Indicator](/Four51/CustomSolutions/wiki/Loading-Indicator/)
  * [Responsive Account Nav](/Four51/CustomSolutions/wiki/Responsive-Account-Nav/)
  * [IE5-IE9 Upgrade Splash View](/Four51/CustomSolutions/wiki/IE-Upgrade-Splash/)
- * [Checkout/Shipping - Same Address for Billing](/Four51/CustomSolutions/wiki/Same-Address-Billing/)
+ * [Checkout/Shipping - Same Address for Billing](/Four51/CustomSolutions/wiki/Checkout-Shipping-Same-Address-for-Billing/)
 * **Product Detail Templates**
 * **Spec Forms**
 * **Image Specifications**
