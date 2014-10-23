@@ -1,0 +1,11 @@
+### Add below code to partials/controls/addressInput.html under the ''<div class="row create-address-type"></div>''
+'''
+<div class="row create-address-shipping">
+   <div class="checkbox">
+      <label ng-show="user.Permissions.contains('CreateBillToAddress')">
+      <input name="isBilling" type="checkbox" ng-model="address.IsBilling" ng-required="!address.IsShipping" />
+      {{'Same Address for Billing' | r | xlat}}
+      </label>
+   </div>
+</div>
+'''
