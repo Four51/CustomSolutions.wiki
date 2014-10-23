@@ -11,3 +11,14 @@
    </div>
 </div>
 ```
+
+#### Add below style to custom.css
+```
+.create-address-shipping {
+	display:none;
+}
+
+.shipSection .create-address-shipping {
+    display: block;
+}
+```
