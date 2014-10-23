@@ -9,7 +9,7 @@
  * [Large Address Customization](/Four51/CustomSolutions/wiki/Large-Address-Customization/)
  * [Four51 Carousel](/Four51/CustomSolutions/wiki/Four51-Carousel/)
  * [ProductZoom](/Four51/CustomSolutions/wiki/ProductZoom/)
- * [Product Lightbox *](/Four51/CustomSolutions/wiki/Product-Lightbox/)
+ * [Product Lightbox *](/Four51/CustomSolutions/wiki/Product-Lightbox/)'
 * **File Override Solutions**
  * [Directory Structure](/Four51/CustomSolutions/wiki/File-Override-Directory-Structure/)
  * [Hide Category Tree](/Four51/CustomSolutions/wiki/Hide-Category-Tree/)
@@ -20,6 +20,7 @@
  * [Add to Cart -> Catalog *](/Four51/CustomSolutions/wiki/Add-to-Cart-Return-to-Catalog/)
  * [Add to Cart -> Stay on Page *](/Four51/CustomSolutions/wiki/Add-to-Cart-Stay-on-Page/)
  * [Responsive Account Nav](/Four51/CustomSolutions/wiki/Responsive-Account-Nav/)
+ * [IE5-IE9 Upgrade Splash View](/Four51/CustomSolutions/wiki/IE-Upgrade-Splash/)
 * **Product Detail Templates**
 * **Spec Forms**
 * **Image Specifications**
