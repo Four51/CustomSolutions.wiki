@@ -22,3 +22,9 @@
     display: block;
 }
 ```
+***
+#### Add shipSection class to partials/controls/orderShipping.html top div
+
+```
+<div class="panel panel-default panel-order shipSection">
+```
