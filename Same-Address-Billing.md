@@ -1,4 +1,4 @@
-### Add below code to partials/controls/addressInput.html under ``<div class="row create-address-type"></div>``
+### Add below code to partials/controls/addressInput.html underneath the div ``<div class="row create-address-type">``
 ```
 <div class="row create-address-shipping">
    <div class="checkbox">
