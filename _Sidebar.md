@@ -20,8 +20,8 @@
  * [Responsive Account Nav](/Four51/CustomSolutions/wiki/Responsive-Account-Nav/)
  * [IE5-IE9 Upgrade Splash View](/Four51/CustomSolutions/wiki/IE-Upgrade-Splash/)
  * [Checkout/Shipping - Same Address for Billing](/Four51/CustomSolutions/wiki/Checkout-Shipping-Same-Address-for-Billing/)
- * [Checkout - Default Bill Address](/Four51/CustomSolutions/wiki/Default-Bill-Address/)
- * [Checkout - Default Bill Address from Ship Address](/Four51/CustomSolutions/wiki/Default-Bill-Address-from-Ship-Address/)
+ * [Checkout/Billing - Default Bill Address](/Four51/CustomSolutions/wiki/Checkout-Billing-Default-Bill-Address/)
+ * [Checkout/Billing - Default Bill Address from Ship Address](/Four51/CustomSolutions/wiki/Checkout-Billing-Default-Bill-Address-from-Ship-Address/)
 * **Product Detail Templates**
 * **Spec Forms**
 * **Image Specifications**
