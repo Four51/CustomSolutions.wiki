@@ -14,6 +14,7 @@
  * [Directory Structure](/Four51/CustomSolutions/wiki/File-Override-Directory-Structure/)
  * [Hide Category Tree](/Four51/CustomSolutions/wiki/Hide-Category-Tree/)
  * [Hide Category View Subcategories](/Four51/CustomSolutions/wiki/Hide-CategoryView-Subcategories/)
+ * [Add Category Description to Category View](/Four51/CustomSolutions/wiki/Add-Category-Description-to-Category-View/)
  * [Hide Category on Catalog](/Four51/CustomSolutions/wiki/Hide-Category-on-Catalog/)
  * [Hide AutoID Field](/Four51/CustomSolutions/wiki/Hide-AutoID-Field/)
  * [Loading Indicator](/Four51/CustomSolutions/wiki/Loading-Indicator/)
