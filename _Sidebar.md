@@ -20,7 +20,6 @@
  * [Add Category Description to Category View](/Four51/CustomSolutions/wiki/Add-Category-Description-to-Category-View/)
  * [Hide Category on Catalog](/Four51/CustomSolutions/wiki/Hide-Category-on-Catalog/)
  * [Hide AutoID Field](/Four51/CustomSolutions/wiki/Hide-AutoID-Field/)
- * [Variant Spec Phone Formatting](/Four51/CustomSolutions/wiki/Variant-Spec-Phone-Formatting/)
  * [Checkout/Billing - Default Bill Address](/Four51/CustomSolutions/wiki/Checkout-Billing-Default-Bill-Address/)
  * [Checkout/Billing - Default Bill Address from Ship Address](/Four51/CustomSolutions/wiki/Checkout-Billing-Default-Bill-Address-from-Ship-Address/)
  * [Checkout/Shipping - Same Address for Billing](/Four51/CustomSolutions/wiki/Checkout-Shipping-Same-Address-for-Billing/)
