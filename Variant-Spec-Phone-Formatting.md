@@ -12,7 +12,7 @@ if($scope.Variant.Specs.Phone1) {
 }
 ```
 
-#### For phone format 111.111.1111
+#### For phone format (111) 111-1111
 ```
 if($scope.Variant.Specs.Phone) {
 	var num = $scope.Variant.Specs.Phone.Value;
