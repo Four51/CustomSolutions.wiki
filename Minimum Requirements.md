@@ -40,11 +40,9 @@ PRODUCT VIEW - Can show front and back or front only based on client's preferenc
 
 * File name: Item # with "-P" at end of file name. (Example: FSCATBROCH-P.jpg)
 
-(they changed this from an "L" to be easier to understand what each image is for)
-
 ### Product Zoom Images
 
-* Width: 1000 px (You had said 1000 was the minimum. Do you want me to set the standard higher than 1000? 1000 is what we used for Mauser and NCG's zoom images.)
+* Width: 1000 px 
 
 * Height: can vary (crop close to image)
 
