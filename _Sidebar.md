@@ -12,6 +12,7 @@
  * [Product Lightbox *](/Four51/CustomSolutions/wiki/Product-Lightbox/)'
 * **File Override Solutions**
  * [Directory Structure](/Four51/CustomSolutions/wiki/File-Override-Directory-Structure/)
+ * [IE5-IE9 Upgrade Splash View](/Four51/CustomSolutions/wiki/IE-Upgrade-Splash/)
  * [Hide Category Tree](/Four51/CustomSolutions/wiki/Hide-Category-Tree/)
  * [Hide Category View Subcategories](/Four51/CustomSolutions/wiki/Hide-CategoryView-Subcategories/)
  * [Add Category Description to Category View](/Four51/CustomSolutions/wiki/Add-Category-Description-to-Category-View/)
@@ -20,7 +21,6 @@
  * [Loading Indicator](/Four51/CustomSolutions/wiki/Loading-Indicator/)
  * [Responsive Account Nav](/Four51/CustomSolutions/wiki/Responsive-Account-Nav/)
  * [Variant Spec Phone Formatting](/Four51/CustomSolutions/wiki/Variant-Spec-Phone-Formatting/)
- * [IE5-IE9 Upgrade Splash View](/Four51/CustomSolutions/wiki/IE-Upgrade-Splash/)
  * [Checkout/Billing - Default Bill Address](/Four51/CustomSolutions/wiki/Checkout-Billing-Default-Bill-Address/)
  * [Checkout/Billing - Default Bill Address from Ship Address](/Four51/CustomSolutions/wiki/Checkout-Billing-Default-Bill-Address-from-Ship-Address/)
  * [Checkout/Shipping - Same Address for Billing](/Four51/CustomSolutions/wiki/Checkout-Shipping-Same-Address-for-Billing/)
