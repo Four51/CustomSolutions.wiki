@@ -13,13 +13,13 @@
 * **File Override Solutions**
  * [Directory Structure](/Four51/CustomSolutions/wiki/File-Override-Directory-Structure/)
  * [IE5-IE9 Upgrade Splash View](/Four51/CustomSolutions/wiki/IE-Upgrade-Splash/)
+ * [Responsive Account Nav](/Four51/CustomSolutions/wiki/Responsive-Account-Nav/)
+ * [Loading Indicator](/Four51/CustomSolutions/wiki/Loading-Indicator/)
  * [Hide Category Tree](/Four51/CustomSolutions/wiki/Hide-Category-Tree/)
  * [Hide Category View Subcategories](/Four51/CustomSolutions/wiki/Hide-CategoryView-Subcategories/)
  * [Add Category Description to Category View](/Four51/CustomSolutions/wiki/Add-Category-Description-to-Category-View/)
  * [Hide Category on Catalog](/Four51/CustomSolutions/wiki/Hide-Category-on-Catalog/)
  * [Hide AutoID Field](/Four51/CustomSolutions/wiki/Hide-AutoID-Field/)
- * [Loading Indicator](/Four51/CustomSolutions/wiki/Loading-Indicator/)
- * [Responsive Account Nav](/Four51/CustomSolutions/wiki/Responsive-Account-Nav/)
  * [Variant Spec Phone Formatting](/Four51/CustomSolutions/wiki/Variant-Spec-Phone-Formatting/)
  * [Checkout/Billing - Default Bill Address](/Four51/CustomSolutions/wiki/Checkout-Billing-Default-Bill-Address/)
  * [Checkout/Billing - Default Bill Address from Ship Address](/Four51/CustomSolutions/wiki/Checkout-Billing-Default-Bill-Address-from-Ship-Address/)
@@ -27,6 +27,7 @@
  * [Checkout/Shipping - Include Actual Ship Rates in Ship Method](/Four51/CustomSolutions/wiki/Checkout-Shipping-Include-Actual-Ship-Rates-in-Ship-Method/)
 * **Product Detail Templates**
 * **Spec Forms**
+ * [Variant Spec Phone Formatting](/Four51/CustomSolutions/wiki/Variant-Spec-Phone-Formatting/)
 * **Image Specifications**
  * [Overview *](/Four51/CustomSolutions/wiki/Overview/)
  * [Understanding Graphic Types](/Four51/CustomSolutions/wiki/Understanding-Graphic-Types/)
