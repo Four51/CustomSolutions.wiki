@@ -1,6 +1,6 @@
 ### Variant Spec Phone Formatting
 
-Add to js/controllers/specFormCtrl.js within  ``scope.save = function(hideErrorWindowAlert){}``
+Add to js/controllers/specFormCtrl.js within the  ``scope.save = function(hideErrorWindowAlert){}`` function.
 
 #### For phone format 111.111.1111
 ```
