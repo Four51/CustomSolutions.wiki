@@ -1,13 +1,12 @@
-### Logo
+#### Logo
 
-### Login
+#### Login
 The OrderCloud 2.0 default login background is 2000 x 1082 pixels (width x height). Any replacement image should be a minimum of this size for optimal results on larger size displays.
 
-### Banner / Carousel
+#### Banner / Carousel
 
 
-### Category Images
-
+#### Category Images
 * Width: 600px
 * Height: 600px - All images should be the same height
 * Image centered vertically and horizontally within the 600 x 600 size
@@ -15,8 +14,7 @@ The OrderCloud 2.0 default login background is 2000 x 1082 pixels (width x heigh
 * File format: JPG
 * File name: Item # with "-C" at end of file name
 
-### Product Images
-
+#### Product Images
 * Width: 500px
 * Height: can vary (crop close to image)
 * If we are showing front and back, stack them vertically and label underneath each "Front" and "Back"
@@ -25,8 +23,7 @@ The OrderCloud 2.0 default login background is 2000 x 1082 pixels (width x heigh
 * File format: JPG
 * File name: Item # with "-P" at end of file name
 
-### Product Zoom Images
-
+#### Product Zoom Images
 * Width: 1000px 
 * Height: can vary (crop close to image)
 * If we are showing front and back, stack them vertically and label underneath each "Front" and "Back"
