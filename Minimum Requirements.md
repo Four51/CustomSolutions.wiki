@@ -8,52 +8,31 @@ The OrderCloud 2.0 default login background is 2000 x 1082 pixels (width x heigh
 
 ### Category Images
 
-CATEGORY VIEW - Only show the front of a product.
-
-* Width: 600 px
-
-* Height: 600 px. All images should be the same height.
-
+* Width: 600px
+* Height: 600px. All images should be the same height.
 * Image centered vertically and horizontally within the 600 x 600 size.
-
 * 72ppi RGB
-
 * File format: JPG
-
 * File name: Item # with "-C" at end of file name. (Example: FSCATBROCH-C.jpg)
 
 ### Product Images
 
-PRODUCT VIEW - Can show front and back or front only based on client's preference.
-
-* Width: 500 px
-
+* Width: 500px
 * Height: can vary (crop close to image)
-
 * If we are showing front and back, stack them vertically and label underneath each "Front" and "Back".
-
 * Image centered horizontally within the 500 size, but cropped vertically so image aligns to the top of the box vertically.
-
 * 72ppi RGB
-
 * File format: JPG
-
 * File name: Item # with "-P" at end of file name. (Example: FSCATBROCH-P.jpg)
 
 ### Product Zoom Images
 
-* Width: 1000 px 
-
+* Width: 1000px 
 * Height: can vary (crop close to image)
-
 * If we are showing front and back, stack them vertically and label underneath each "Front" and "Back"
-
 * Image centered horizontally within the 1000 size, but cropped vertically so image aligns to the top of the box vertically.
-
 * 72ppi RGB
-
 * File format: JPG
-
 * File name: Item # with "-Z" at end of file name. (Example: FSCATBROCH-Z.jpg)
 
 
