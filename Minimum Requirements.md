@@ -9,7 +9,7 @@ The OrderCloud 2.0 default login background is 2000 x 1082 pixels (width x heigh
 ### Category Images
 
 * Width: 600px
-* Height: 600px. All images should be the same height.
+* Height: 600px - All images should be the same height
 * Image centered vertically and horizontally within the 600 x 600 size
 * 72ppi RGB
 * File format: JPG
@@ -19,7 +19,7 @@ The OrderCloud 2.0 default login background is 2000 x 1082 pixels (width x heigh
 
 * Width: 500px
 * Height: can vary (crop close to image)
-* If we are showing front and back, stack them vertically and label underneath each "Front" and "Back".
+* If we are showing front and back, stack them vertically and label underneath each "Front" and "Back"
 * Image centered horizontally within the 500 size, but cropped vertically so image aligns to the top of the box vertically.
 * 72ppi RGB
 * File format: JPG
