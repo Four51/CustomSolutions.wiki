@@ -8,7 +8,7 @@ It takes two values -
 
 You need to have as many images in the static spec group as you do dropdown values for the spec you are enhancing. The names for the static file specs need to match the value they are meant for exactly.
 
-All of the styling and the templates are within the <a target="_blank" href="/Four51/CustomSolutions/blob/master/Custom%20Solutions/customimageselector.js">
+All of the styling and the templates are within the <a target="_blank" href="//github.com/Four51/CustomSolutions/blob/master/customimageselector.js">
 customimageselector.js</a> file.
 
 >**Important:** 
