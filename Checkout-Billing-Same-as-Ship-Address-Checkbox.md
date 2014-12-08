@@ -1,5 +1,7 @@
-/* js/directives/orderbilling.js */
+#### js/directives/orderbilling.js
 
+1. Inject $rootScope, OrderService, and ShipperService
+2. 
 ```
 four51.app.directive('orderbilling', ['$rootScope', 'Order', 'Shipper', 'Address', 'AddressList', function($rootScope, Order, Shipper, Address, AddressList) {
 	var obj = {
