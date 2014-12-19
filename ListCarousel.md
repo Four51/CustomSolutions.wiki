@@ -1,7 +1,7 @@
 ## Four51 List Carousel
 The following will aid in the setup of the list carousel feature.
 
-To get started, Add [listCarousel.js](https://github.com/JennyJJ/CustomSolutions/blob/master/listCarousel.js) as a directive file override, and the other two files in the "ListCarousel" folder ([78067e931a62195f14f7fb82873b3773.js](https://github.com/JennyJJ/CustomSolutions/blob/master/78067e931a62195f14f7fb82873b3773.js) and [listCarouselCode.js](https://github.com/JennyJJ/CustomSolutions/blob/master/listCarouselCode.js)) as overrides in the following path: lib/angular/plugins/
+To get started, Add [listCarousel.js](https://github.com/JennyJJ/CustomSolutions/blob/master/ListCarousel/listCarousel.js) as a directive file override, and the other two files in the "ListCarousel" folder ([78067e931a62195f14f7fb82873b3773.js](https://github.com/JennyJJ/CustomSolutions/blob/master/ListCarousel/78067e931a62195f14f7fb82873b3773.js) and [listCarouselCode.js](https://github.com/JennyJJ/CustomSolutions/blob/master/ListCarousel/listCarouselCode.js)) as overrides in the following path: lib/angular/plugins/
 Add the following in place of the <categorylistview></categorylistview> tag: <listcarousel></listcarousel>
 
 ***
