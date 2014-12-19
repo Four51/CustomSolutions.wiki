@@ -1,4 +1,4 @@
-## Four51 List Carousel
+## Four51 Three-Sixty View
 The following will aid in the setup of the three-sixty view feature. Allows a product image to be displayed in a 360 degree fashion by utilizing images uploaded as static specs.
 
 To get started, Add [threeSixtyView.js](https://github.com/JennyJJ/CustomSolutions/blob/master/threeSixtyView.js) as a directive file override to your index.html file.
