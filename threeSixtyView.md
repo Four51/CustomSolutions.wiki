@@ -1,7 +1,7 @@
 ## Four51 Three-Sixty View
 The following will aid in the setup of the three-sixty view feature. Allows a product image to be displayed in a 360 degree fashion by utilizing images uploaded as static specs.
 
-To get started, Add [threeSixtyView.js](https://github.com/JennyJJ/CustomSolutions/blob/master/threeSixtyView.js) as a directive file override to your index.html file.
+To get started, add [threeSixtyView.js](https://github.com/JennyJJ/CustomSolutions/blob/master/threeSixtyView.js) as a directive file override to your index.html file.
 
 ### Product Configuration:
 Static specs will have to be added to the respective product.  Under the static specs tab, choose a custom spec group and name the spec group "threesixty".
