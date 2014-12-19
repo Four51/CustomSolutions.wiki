@@ -9,7 +9,7 @@
  * [Product Search Input](/Four51/CustomSolutions/wiki/Product-Search-Input/)
  * [Large Address Customization](/Four51/CustomSolutions/wiki/Large-Address-Customization/)
  * [Four51 Carousel](/Four51/CustomSolutions/wiki/Four51-Carousel/)
- * [addToCartPreview](/Four51/CustomSolutions/wiki/test/)
+ * [addToCartPreview](/Four51/CustomSolutions/wiki/addToCartPreview/)
  * [ProductZoom](/Four51/CustomSolutions/wiki/ProductZoom/)
  * [Product Lightbox *](/Four51/CustomSolutions/wiki/Product-Lightbox/)'
 * **File Override Solutions**
