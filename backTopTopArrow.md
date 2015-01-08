@@ -1,3 +1,13 @@
+#### add to index.html under bottom .wrapper `<div>`
+``` 
+<div>
+	<back-to-top duration="500" title="Back To Top" offset="400">
+		<span class="fa fa-chevron-circle-up"></span>
+	</back-to-top>
+</div>
+``` 
+
+#### add to custom.css
 ``` 
 a.back-to-top {
     bottom: 2em;
