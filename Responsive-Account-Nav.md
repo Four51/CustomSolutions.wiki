@@ -1,5 +1,7 @@
 ### Better Responsive Account Navigation
 
+>**Note:** January 2015 - This has been added to the base repository and will be included in the next maintenance release. 
+
 The Account dropdown menu when on smaller viewports only shows the User Information button and pills. Use the following instructions to add responsive navigation for all children of account Nav.
 
 ```
