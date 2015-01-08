@@ -5,16 +5,22 @@
 * **Code Snippets**
  * [Selection Field Buttons](/Four51/CustomSolutions/wiki/Selection-Fields-as-Buttons/)
 * **Custom Solutions**
- * [Selection Field Image Selector](/Four51/CustomSolutions/wiki/Custom-Image-Selector/)
+ * [Product Zoom](/Four51/CustomSolutions/wiki/ProductZoom/)
+ * [Product Lightbox *](/Four51/CustomSolutions/wiki/Product-Lightbox/)'
+ * [Product 360 View](/Four51/CustomSolutions/wiki/threeSixtyView/)
+ * [Image Carousel](/Four51/CustomSolutions/wiki/Four51-Carousel/)
+ * [Product Upsell](/Four51/CustomSolutions/wiki/ProductUpsell/)
+ * [Product Wish List](/Four51/CustomSolutions/wiki/ProductWishList/)
+ * [Product Matrix](/Four51/CustomSolutions/wiki/ProductMatrix/)
+ * [Add To CartPreview](/Four51/CustomSolutions/wiki/addToCartPreview/)
+ * [Custom Image Selector](/Four51/CustomSolutions/wiki/Custom-Image-Selector/)
+ * [Mini Cart](/Four51/CustomSolutions/wiki/MiniCart/)
  * [Product Search Input](/Four51/CustomSolutions/wiki/Product-Search-Input/)
  * [Large Address Customization](/Four51/CustomSolutions/wiki/Large-Address-Customization/)
- * [Four51 Carousel](/Four51/CustomSolutions/wiki/Four51-Carousel/)
- * [addToCartPreview](/Four51/CustomSolutions/wiki/addToCartPreview/)
+ * [Anchor Link Scroll](/Four51/CustomSolutions/wiki/anchorLinkScroll/)
  * [Back to Top Arrow](/Four51/CustomSolutions/wiki/backTopTopArrow/)
- * [ListCarousel](/Four51/CustomSolutions/wiki/ListCarousel/)
- * [threeSixtyView](/Four51/CustomSolutions/wiki/threeSixtyView/)
- * [ProductZoom](/Four51/CustomSolutions/wiki/ProductZoom/)
- * [Product Lightbox *](/Four51/CustomSolutions/wiki/Product-Lightbox/)'
+ * [List Carousel](/Four51/CustomSolutions/wiki/ListCarousel/)
+ * [Mandrill Custom Email Integration](/Four51/CustomSolutions/wiki/MandrillCustomEmailIntegration/)
 * **File Override Solutions**
  * [Directory Structure](/Four51/CustomSolutions/wiki/File-Override-Directory-Structure/)
  * [Responsive Account Nav](/Four51/CustomSolutions/wiki/Responsive-Account-Nav/)
