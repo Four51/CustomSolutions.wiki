@@ -14,7 +14,7 @@
  * [Product Matrix *](/Four51/CustomSolutions/wiki/ProductMatrix/)
  * [Add To CartPreview](/Four51/CustomSolutions/wiki/addToCartPreview/)
  * [Custom Image Selector](/Four51/CustomSolutions/wiki/Custom-Image-Selector/)
- * [Mini Cart](/Four51/CustomSolutions/wiki/MiniCart/)'
+ * [Mini Cart *](/Four51/CustomSolutions/wiki/MiniCart/)
  * [Product Search Input](/Four51/CustomSolutions/wiki/Product-Search-Input/)
  * [Large Address Customization](/Four51/CustomSolutions/wiki/Large-Address-Customization/)
  * [Anchor Link Scroll *](/Four51/CustomSolutions/wiki/anchorLinkScroll/)
