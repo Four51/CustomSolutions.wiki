@@ -1,5 +1,7 @@
 ### Hide the AutoID text when Checkout Behavior Permission 'Allow system-generated PO ID' is not selected
 
+>**Note:** January 2015 - This has been added to the base repository and will be included in the next maintenance release. 
+
 #### Override partials/controls/orderDetails.html
 
 ##### Don't show autoID text when checkbox isn't active
