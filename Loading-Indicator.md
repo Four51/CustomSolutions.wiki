@@ -1,5 +1,7 @@
 ### Loading Indicator Enhancements
 
+>**Note:** January 2015 - This has been added to the base repository and will be included in the next maintenance release. 
+
 **Override partials/controls/loadingIndicator.html**
 
 Replace ```<div class="container col-xs-12 app-loading-indicator-cell">``` with ```<div class="col-xs-12 app-loading-indicator-cell">``` removing the .container class
