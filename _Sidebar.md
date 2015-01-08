@@ -10,6 +10,7 @@
  * [Large Address Customization](/Four51/CustomSolutions/wiki/Large-Address-Customization/)
  * [Four51 Carousel](/Four51/CustomSolutions/wiki/Four51-Carousel/)
  * [addToCartPreview](/Four51/CustomSolutions/wiki/addToCartPreview/)
+ * [Back to Top Arrow](/Four51/CustomSolutions/wiki/backTopTopArrow/)
  * [ListCarousel](/Four51/CustomSolutions/wiki/ListCarousel/)
  * [threeSixtyView](/Four51/CustomSolutions/wiki/threeSixtyView/)
  * [ProductZoom](/Four51/CustomSolutions/wiki/ProductZoom/)
