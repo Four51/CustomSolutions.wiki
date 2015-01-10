@@ -2,20 +2,7 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="f7313189-66c9-4190-9761-734e8bf24652" name="Default" comment="">
-      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/images/pdt-lightbox.jpg" />
-      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/images/staticExample.jpg" />
-      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/images/staticProductStaticSpecs.jpg" />
-      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/images/variableProductStaticSpecs.jpg" />
-      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/images/variableProductVariants.jpg" />
-      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/images/variantExample1.jpg" />
-      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/images/variantExample2.jpg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/Comparing-Display-Resolution.md" afterPath="$PROJECT_DIR$/Comparing-Display-Resolution.md" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/High-Resolution-Displays.md" afterPath="$PROJECT_DIR$/High-Resolution-Displays.md" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/Mixed-Content.md" afterPath="$PROJECT_DIR$/Mixed-Content.md" />
       <change type="MODIFICATION" beforePath="$PROJECT_DIR$/Product-Lightbox.md" afterPath="$PROJECT_DIR$/Product-Lightbox.md" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/Understanding-Graphic-Types.md" afterPath="$PROJECT_DIR$/Understanding-Graphic-Types.md" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/Understanding-Resolution.md" afterPath="$PROJECT_DIR$/Understanding-Resolution.md" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/.idea/workspace.xml" afterPath="$PROJECT_DIR$/.idea/workspace.xml" />
     </list>
     <ignored path="CustomSolutionsWiki.iws" />
     <ignored path=".idea/workspace.xml" />
@@ -54,8 +41,8 @@
       <file leaf-file-name="Product-Lightbox.md" pinned="false" current="true" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/Product-Lightbox.md">
           <provider selected="true" editor-type-id="text-editor">
-            <state vertical-scroll-proportion="0.5361803" vertical-offset="2013" max-vertical-offset="3009">
-              <caret line="145" column="25" selection-start-line="145" selection-start-column="25" selection-end-line="145" selection-end-column="25" />
+            <state vertical-scroll-proportion="0.8991696" vertical-offset="2166" max-vertical-offset="3026">
+              <caret line="172" column="0" selection-start-line="172" selection-start-column="0" selection-end-line="172" selection-end-column="0" />
               <folding />
             </state>
           </provider>
@@ -481,8 +468,8 @@
     </entry>
     <entry file="file://$PROJECT_DIR$/Product-Lightbox.md">
       <provider selected="true" editor-type-id="text-editor">
-        <state vertical-scroll-proportion="0.5361803" vertical-offset="2013" max-vertical-offset="3009">
-          <caret line="145" column="25" selection-start-line="145" selection-start-column="25" selection-end-line="145" selection-end-column="25" />
+        <state vertical-scroll-proportion="0.8991696" vertical-offset="2166" max-vertical-offset="3026">
+          <caret line="172" column="0" selection-start-line="172" selection-start-column="0" selection-end-line="172" selection-end-column="0" />
           <folding />
         </state>
       </provider>

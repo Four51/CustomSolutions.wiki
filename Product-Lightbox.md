@@ -166,6 +166,7 @@ Assign the Lightbox PDT (Product Detail Template to your product)
 ![Variable Product Static Specs](/Four51/CustomSolutions/wiki/images/variableProductStaticSpecs.jpg) 
 
 
-![Static Example](/Four51/CustomSolutions/wiki/images/staticExample.jpg) 
+![Static Example](/Four51/CustomSolutions/wiki/images/variantExample1.jpg) 
+![Static Example](/Four51/CustomSolutions/wiki/images/variantExample2.jpg) 
 
 
