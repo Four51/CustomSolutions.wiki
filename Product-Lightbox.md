@@ -11,7 +11,7 @@ Code samples are also located at: [CustomSolutions/bootstrapLightbox](//github.c
 - productDetailTemplate.html
 ```
 
-#### Code Setup
+### Code Setup
 
 In the above files, follow these steps.
 
@@ -116,5 +116,56 @@ scope.index = 0;
 
 * **Update the css/custom.css file override with the lightbox css [CustomSolutions/bootstrapLightbox/custom.css](//github.com/Four51/CustomSolutions/blob/master/bootstrapLightbox/custom.css)**
 
-#### Product Setup
+* **Create a new Product Detail Template and replace the product image panel div with the below div 
+[CustomSolutions/bootstrapLightbox/productDetailTemplate.html](//github.com/Four51/CustomSolutions/blob/master/bootstrapLightbox/productDetailTemplate.html)**
+
+```
+<!-- replace the product image panel div with the below code -->
+<!-- PRODUCT IMAGE PANEL!-->
+<div class="col-md-4 col-collapse">
+	<div class="panel panel-default">
+		<div class="panel-body">
+			<!-- lightbox -->
+			<div class="galleryImages">
+				<li ng-repeat="image in LineItem.images">
+					<a ng-click="openLightboxModal($index)" ng-class="{active: $index==$parent.index}">
+						<img ng-src="{{image.url}}" class="product-image-large img-responsive" />
+					</a>
+				</li>
+			</div>
+		</div>
+		<div class="panel-footer">
+			<ul class="galleryThumbs">
+			  <li ng-repeat="image in LineItem.images">
+				<a ng-click="$parent.index=$index" ng-class="{active: $index==$parent.index}">
+				  <img ng-src="{{image.thumbUrl}}" class="img-thumbnail img-responsive" />
+				</a>
+			  </li>
+			</ul>
+		</div>
+		<!-- lightbox -->
+	</div>
+</div>	
+<!-- PRODUCT IMAGE PANEL!-->
+```
+
+### Product Setup
+
+Assign the Lightbox PDT (Product Detail Template to your product)
+![PDT](/Four51/CustomSolutions/wiki/images/pdt-lightbox.jpg) 
+
+#### Static Product
+
+![Static Product Static Specs](/Four51/CustomSolutions/wiki/images/staticProductStaticSpecs.jpg) 
+
+![Static Example](/Four51/CustomSolutions/wiki/images/staticExample.jpg) 
+
+#### Variable Product (i.e. Color Variant)
+
+![Variable Product Variants](/Four51/CustomSolutions/wiki/images/variableProductVariants.jpg) 
+![Variable Product Static Specs](/Four51/CustomSolutions/wiki/images/variableProductStaticSpecs.jpg) 
+
+
+![Static Example](/Four51/CustomSolutions/wiki/images/staticExample.jpg) 
+
 

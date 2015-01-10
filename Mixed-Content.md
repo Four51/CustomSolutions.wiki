@@ -11,7 +11,7 @@ SSL certificates are used to secure the transmission of data through web applica
 
 A lock in the upper left of the browser url bar shows whether a website is encrypted (trusted). 
 
-![SSL - Secure](/JennyJJ/CustomSolutions/wiki/images/ssl-secure.jpg)
+![SSL - Secure](/Four51/CustomSolutions/wiki/images/ssl-secure.jpg)
 
 ### What is _hotlinking_?
 Inline linking, or _hotlinking_, is “the use of a linked object, often an image, from one site by a web page belonging to a second site”. In OrderCloud 2.0, hotlinking can result in your app having **Mixed Content** if the link is not secure, i.e. served over http and not https. 
@@ -19,7 +19,7 @@ Inline linking, or _hotlinking_, is “the use of a linked object, often an imag
 ### What is Mixed Content?
 Mixed content is when plain text content (i.e http) is served over an https connection. Attackers may then use these resources to modify data during transit, such as images and script files, and therefore compromise the entire encryption chain. 
 
-![SSL - Insecure](/JennyJJ/CustomSolutions/wiki/images/ssl-insecure.jpg)
+![SSL - Insecure](/Four51/CustomSolutions/wiki/images/ssl-insecure.jpg)
 
 Mixed content, most importantly, can make a web application vulnerable to attacks such as cross-site scripting (XSS) and MITM (Man in the Middle) attacks, but also results in additional page load time, as the server has to contact the remote server to request the resource. 
 
@@ -39,4 +39,4 @@ Order Cloud 2.0 is a SPA (single page application) which means any time a page i
 _"By default, mixed (active) content is blocked in Internet Explorer (version 10+), Mozilla Firefox (version 23+) and Google Chrome (version 21+). When mixed content is blocked, you may see a blank page or a message saying that "Only secure content is displayed"._  - 
 <a target="_blank" href="//kb.iu.edu/d/bdny">//kb.iu.edu/d/bdny</a>
 
-![Mixed Content Blocking](/JennyJJ/CustomSolutions/wiki/images/blocked-mixed-content-errors.png) 
+![Mixed Content Blocking](/Four51/CustomSolutions/wiki/images/blocked-mixed-content-errors.png) 

@@ -11,14 +11,14 @@ It is often measured in pixels per inch (PPI) or dots per inch (DPI).
 #### Device Pixels
 A device pixel (or physical pixel) is _the tiniest physical unit_ in a display. 
 
-![Vector vs. Raster](/JennyJJ/CustomSolutions/wiki/images/pixel-device.jpg) 
+![Vector vs. Raster](/Four51/CustomSolutions/wiki/images/pixel-device.jpg) 
 
 #### Bitmap Pixels
 A bitmap pixel is _the smallest unit of data in a raster image_.
 
-![Vector vs. Raster](/JennyJJ/CustomSolutions/wiki/images/pixel-bitmap.jpg) 
+![Vector vs. Raster](/Four51/CustomSolutions/wiki/images/pixel-bitmap.jpg) 
 
 #### CSS Pixels
 A CSS pixel is an abstract unit used by browsers to precisely and consistently draw content on web pages. _On standard density displays, 1 CSS pixel corresponds to 1 device pixel_.
 
-![Vector vs. Raster](/JennyJJ/CustomSolutions/wiki/images/pixel-css.jpg) 
+![Vector vs. Raster](/Four51/CustomSolutions/wiki/images/pixel-css.jpg) 
