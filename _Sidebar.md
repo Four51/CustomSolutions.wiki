@@ -30,6 +30,7 @@
  * [Hide Category Tree](/Four51/CustomSolutions/wiki/Hide-Category-Tree/)
  * [Hide Category View Subcategories](/Four51/CustomSolutions/wiki/Hide-CategoryView-Subcategories/)
  * [Add Category Description to Category View](/Four51/CustomSolutions/wiki/Add-Category-Description-to-Category-View/)
+ * [Only show subcategories on main category (not products)](/Four51/CustomSolutions/wiki/MainCategory-ShowOnlySubcategories/)
  * [Hide Category on Catalog](/Four51/CustomSolutions/wiki/Hide-Category-on-Catalog/)
  * [Checkout/Billing - Default Bill Address](/Four51/CustomSolutions/wiki/Checkout-Billing-Default-Bill-Address/)
  * [Checkout/Billing - Default Bill Address from Ship Address](/Four51/CustomSolutions/wiki/Checkout-Billing-Default-Bill-Address-from-Ship-Address/)
