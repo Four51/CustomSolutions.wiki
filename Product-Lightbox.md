@@ -1,8 +1,5 @@
-### Product Lightbox
-
-
 The Product Lightbox requires additions of and to the following files.
-Code samples are also located at: //github.com/Four51/CustomSolutions/tree/master/bootstrapLightbox
+Code samples are also located at: [CustomSolutions/bootstrapLightbox](//github.com/Four51/CustomSolutions/tree/master/bootstrapLightbox)
 
 ```
 - bootstrapLightbox.js
@@ -18,7 +15,7 @@ Code samples are also located at: //github.com/Four51/CustomSolutions/tree/maste
 
 In the above files, follow these steps.
 
-1. Add a file override for the Bootstrap Lightbox plugin file ( //github.com/Four51/CustomSolutions/blob/master/bootstrapLightbox/bootstrapLightbox.js ) 
+1. Add a file override for the Bootstrap Lightbox plugin file [CustomSolutions/bootstrapLightbox/bootstrapLightbox.js](//github.com/Four51/CustomSolutions/blob/master/bootstrapLightbox/bootstrapLightbox.js) 
 `lib/angular/plugins/bootstrapLightbox.js`
 
 2. Add the plugin script reference to index.html
@@ -117,7 +114,7 @@ scope.index = 0;
 /*bootstrap lightbox*/
 ```
 
-7. Update the css/custom.css file override with the lightbox css ( //github.com/Four51/CustomSolutions/blob/master/bootstrapLightbox/custom.css ) 
+7. Update the css/custom.css file override with the lightbox css [CustomSolutions/bootstrapLightbox/custom.css](//github.com/Four51/CustomSolutions/blob/master/bootstrapLightbox/custom.css) 
 
 #### Product Setup
 
