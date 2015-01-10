@@ -15,13 +15,13 @@ Code samples are also located at: [CustomSolutions/bootstrapLightbox](//github.c
 
 In the above files, follow these steps.
 
-1. Add a file override for the Bootstrap Lightbox plugin file [CustomSolutions/bootstrapLightbox/bootstrapLightbox.js](//github.com/Four51/CustomSolutions/blob/master/bootstrapLightbox/bootstrapLightbox.js) 
+* **Add a file override for the Bootstrap Lightbox plugin file [CustomSolutions/bootstrapLightbox/bootstrapLightbox.js](//github.com/Four51/CustomSolutions/blob/master/bootstrapLightbox/bootstrapLightbox.js)**
 `lib/angular/plugins/bootstrapLightbox.js`
 
-2. Add the plugin script reference to index.html
+* **Add the plugin script reference to index.html**
 `<script src="lib/angular/plugins/bootstrapLightbox.js" data-group="cdn"></script>`
 
-3. Add the plugin dependency to js/app.js
+* **Add the plugin dependency to js/app.js**
 ```
 'use strict';
 
@@ -32,7 +32,7 @@ four51.app = angular.module('451order', ['ngResource', 'ngRoute', 'ngAnimate', '
 
 >**Note:** Failure to complete the above three steps prior to the below steps may result in the site not loading properly. 
 
-4. Inject the dependency into js/controllers/productCtrl.js
+* **Inject the dependency into js/controllers/productCtrl.js**
 
 (lines 1-2)
 ```
@@ -40,7 +40,7 @@ four51.app.controller('ProductCtrl', ['$scope', '$routeParams', '$route', '$loca
     function ($scope, $routeParams, $route, $location, $451, Product, ProductDisplayService, Order, Variant, User, Lightbox) {
 ```
 
-5. Add the following functions to js/controllers/productCtrl.js
+* **Add the following functions to js/controllers/productCtrl.js**
 
 (lines 43-54)
 ```
@@ -58,7 +58,7 @@ $scope.openLightboxModal = function (index) {
 /*bootstrap lightbox*/
 ```
 
-6. Add the following functions to js/services/productDisplayService.js
+* **Add the following functions to js/services/productDisplayService.js**
 
 (lines 111-160)
 ```
@@ -114,7 +114,7 @@ scope.index = 0;
 /*bootstrap lightbox*/
 ```
 
-7. Update the css/custom.css file override with the lightbox css [CustomSolutions/bootstrapLightbox/custom.css](//github.com/Four51/CustomSolutions/blob/master/bootstrapLightbox/custom.css) 
+* **Update the css/custom.css file override with the lightbox css [CustomSolutions/bootstrapLightbox/custom.css](//github.com/Four51/CustomSolutions/blob/master/bootstrapLightbox/custom.css)**
 
 #### Product Setup
 
