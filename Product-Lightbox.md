@@ -159,10 +159,12 @@ For static products, setup your Static Specs as follows:
 
 ##### Large images
 Spec Group Name: GalleryImages
+
 Spec Name: Numerical (1,2,3 .. )
 
 ##### Thumbnail images
 Spec Group Name: GalleryThumbs
+
 Spec Name: Numerical (1,2,3 .. )
 
 
@@ -174,7 +176,7 @@ The numerical attribute for Large and Small image spec names must match!
 ![Static Example](/Four51/CustomSolutions/wiki/images/staticExample.jpg) 
 
 #### Variable Product (i.e. Color Variant)
-For static products, setup your Static Specs as follows:
+For variable products, setup your Static Specs as follows:
 
 ##### Large images
 Spec Group Name: [color]Large
@@ -187,6 +189,7 @@ Spec Name: Numerical (1,2,3 .. )
 
 ##### Static Spec Example
 The color and numerical attribute(s) for Large and Small image spec names must match!
+The color must match your variant colors! 
 ![Variable Product Variants](/Four51/CustomSolutions/wiki/images/variableProductVariants.jpg) 
 ![Variable Product Static Specs](/Four51/CustomSolutions/wiki/images/variableProductStaticSpecs.jpg) 
 
