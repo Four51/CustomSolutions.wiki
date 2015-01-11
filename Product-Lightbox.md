@@ -155,17 +155,42 @@ Assign the Lightbox PDT (Product Detail Template to your product)
 ![PDT](/Four51/CustomSolutions/wiki/images/pdt-lightbox.jpg) 
 
 #### Static Product
+For static products, setup your Static Specs as follows:
 
+##### Large images
+Spec Group Name: GalleryImages
+Spec Name: Numerical (1,2,3 .. )
+
+##### Thumbnail images
+Spec Group Name: GalleryThumbs
+Spec Name: Numerical (1,2,3 .. )
+
+
+##### Static Spec Example
+The numerical attribute for Large and Small image spec names must match!
 ![Static Product Static Specs](/Four51/CustomSolutions/wiki/images/staticProductStaticSpecs.jpg) 
 
+##### View Example
 ![Static Example](/Four51/CustomSolutions/wiki/images/staticExample.jpg) 
 
 #### Variable Product (i.e. Color Variant)
+For static products, setup your Static Specs as follows:
 
+##### Large images
+Spec Group Name: [color]Large
+Spec Name: Numerical (1,2,3 .. )
+
+##### Thumbnail images
+Spec Group Name: [color]Small
+Spec Name: Numerical (1,2,3 .. )
+
+
+##### Static Spec Example
+The color and numerical attribute(s) for Large and Small image spec names must match!
 ![Variable Product Variants](/Four51/CustomSolutions/wiki/images/variableProductVariants.jpg) 
 ![Variable Product Static Specs](/Four51/CustomSolutions/wiki/images/variableProductStaticSpecs.jpg) 
 
-
+##### View Example(s)
 ![Static Example](/Four51/CustomSolutions/wiki/images/variantExample1.jpg) 
 ![Static Example](/Four51/CustomSolutions/wiki/images/variantExample2.jpg) 
 
