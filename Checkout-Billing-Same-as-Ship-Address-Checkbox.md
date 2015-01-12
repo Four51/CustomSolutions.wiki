@@ -5,7 +5,14 @@
 four51.app.directive('ordershipping', ['$rootScope', 'Order', 'Shipper', 'Address', 'AddressList', function($rootScope, Order, Shipper, Address, AddressList) {
 ```
 * add broadcast for ship address change / line 153
+```
+$rootScope.$broadcast('shipChange');
+```
+
 * add broadcast for ship method change / line 203
+```
+$rootScope.$broadcast('shipChange');
+```
 
 #### js/directives/orderbilling.js
 
