@@ -49,7 +49,7 @@ $scope.$watch('currentOrder.BillAddressID', function(newValue) {
 	}
 });
 ```
-* add resetBilling fn and $scope.$on for same as shipping checkbox / lines 67-84
+* add resetBilling fn and $scope.$on for same as shipping checkbox under `$scope.$on('event:AddressCancel')` / lines 60-78
 ```
 $scope.resetBilling = function() {
 
