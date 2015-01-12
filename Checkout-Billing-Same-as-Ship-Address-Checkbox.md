@@ -27,14 +27,27 @@ four51.app.directive('orderbilling', ['$rootScope', 'Order', 'Shipper', 'Address
 $scope.currentOrder.copyShipAddress = false;
 ```
 
-* add to $scope.watch for same as shipping checkbox / lines 52-57
+* update $scope.watch on line 36 with code below / lines 36-54
 ```
-if ($scope.currentOrder.BillAddressID != $scope.orderShipAddress.ID) {
-	$scope.currentOrder.copyShipAddress = false;
-}
-if ($scope.currentOrder.BillAddressID == $scope.orderShipAddress.ID) {
-	$scope.currentOrder.copyShipAddress = true;
-}
+$scope.$watch('currentOrder.BillAddressID', function(newValue) {
+	if (newValue) {
+		Address.get(newValue, function(add) {
+			if ($scope.user.Permissions.contains('EditBillToName') && !add.IsCustEditable) {
+				$scope.currentOrder.BillFirstName = add.FirstName;
+				$scope.currentOrder.BillLastName = add.LastName;
+			}
+			$scope.BillAddress = add;
+		});
+
+		if ($scope.currentOrder.BillAddressID != $scope.orderShipAddress.ID) {
+			$scope.currentOrder.copyShipAddress = false;
+		}
+		if ($scope.currentOrder.BillAddressID == $scope.orderShipAddress.ID) {
+			$scope.currentOrder.copyShipAddress = true;
+		}
+		
+	}
+});
 ```
 * add resetBilling fn for same as shipping checkbox / lines 66-84
 ```
