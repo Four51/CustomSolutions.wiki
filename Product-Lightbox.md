@@ -21,7 +21,7 @@ In the above files, follow these steps.
 * **Add the plugin script reference to index.html**
 `<script src="lib/angular/plugins/bootstrapLightbox.js" data-group="cdn"></script>`
 
-* **Add the plugin dependency to js/app.js**
+* **Add the plugin dependency to js/app.js (replace contents with code below but be sure that you aren't overriding any other plugins that have been injected)**
 ```
 'use strict';
 
