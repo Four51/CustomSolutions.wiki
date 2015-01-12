@@ -69,3 +69,18 @@ $scope.$on('shipChange', function() {
 	$scope.currentOrder.copyShipAddress = false;
 });
 ```
+
+#### partials/controls/orderBilling.html
+
+* Inject $rootScope (line 1)
+
+#### partials/controls/paymentSelection.html
+
+* Add ng-disabled to the New Address button on line 30 as shown below
+```
+<button class="btn btn-info pull-right" type="button"
+		ng-hide="(billaddressform || (!addressform && (addresses | filter:{IsBilling:true}).length == 0) || !user.Permissions.contains('CreateBillToAddress'))"
+		ng-click="billaddressform = true" ng-disabled="currentOrder.copyShipAddress">
+	{{('New' | r) + ' ' +  ('Address' | r) | xlat}}
+</button>
+```
