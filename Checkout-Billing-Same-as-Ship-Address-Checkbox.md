@@ -4,13 +4,13 @@
 ```
 four51.app.directive('ordershipping', ['$rootScope', 'Order', 'Shipper', 'Address', 'AddressList', function($rootScope, Order, Shipper, Address, AddressList) {
 ```
-* add broadcast for ship address change / line 152 right above saveChanges() fn.
+* add broadcast for ship address change / line 152 right above `saveChanges()` fn.
 ```
 // broadcast to orderbilling.js that ship address changed
 $rootScope.$broadcast('shipChange');
 ```
 
-* add broadcast for ship method change / line 204 right above $scope.$on
+* add broadcast for ship method change / line 204 right above `$scope.$on`
 ```
 // broadcast to orderbilling.js that ship method changed
 $rootScope.$broadcast('shipChange');
