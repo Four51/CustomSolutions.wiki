@@ -2,3 +2,5 @@ The _**Large Address Customization**_ directive can be used to implement the pag
 
 <a target="_blank" href="/JennyJJ/CustomSolutions/blob/master/largeAddressCustomization.js">
 largeAddressCustomization.js</a>
+
+_Jan 2015: Instructions need updated_
