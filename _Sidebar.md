@@ -17,7 +17,6 @@
  * [Custom Image Selector](/Four51/CustomSolutions/wiki/Custom-Image-Selector/)
  * [Mini Cart *](/Four51/CustomSolutions/wiki/MiniCart/)
  * [Product Search Input](/Four51/CustomSolutions/wiki/Product-Search-Input/)
- * [Large Address Customization *](/Four51/CustomSolutions/wiki/Large-Address-Customization/)
  * [Anchor Link Scroll *](/Four51/CustomSolutions/wiki/anchorLinkScroll/)
  * [Back to Top Arrow](/Four51/CustomSolutions/wiki/backTopTopArrow/)
  * [List Carousel](/Four51/CustomSolutions/wiki/ListCarousel/)
