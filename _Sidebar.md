@@ -23,7 +23,7 @@
  * [Mandrill Custom Email Integration *](/Four51/CustomSolutions/wiki/MandrillCustomEmailIntegration/)
 * **File Override Solutions**
  * [Directory Structure](/Four51/CustomSolutions/wiki/File-Override-Directory-Structure/)
- * [Anon User - Force Login/Register *](/Four51/CustomSolutions/wiki/Anon-User-Force-Login-Register/)
+ * [Anon User - Force Login/Register](/Four51/CustomSolutions/wiki/Anon-User-Force-Login-Register/)
  * [Responsive Account Nav](/Four51/CustomSolutions/wiki/Responsive-Account-Nav/)
  * [Loading Indicator](/Four51/CustomSolutions/wiki/Loading-Indicator/)
  * [Hide AutoID Field](/Four51/CustomSolutions/wiki/Hide-AutoID-Field/)
