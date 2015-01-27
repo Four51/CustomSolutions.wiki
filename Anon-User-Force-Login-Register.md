@@ -33,7 +33,7 @@ else{
 }
 ```
 
-* Replace line 61 with the following snippet for previously registered logged in user
+* Replace line 67 with the following snippet for previously registered logged in user
 ```
 //$location.path("/catalog");
 if($scope.currentOrder){
