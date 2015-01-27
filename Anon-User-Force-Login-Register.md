@@ -19,7 +19,7 @@ Code modification will check if the user is a tempCustomer and has a current ord
 
 * Replace lines 1-2  with the following snippet to inject the Order Service into the controller
 ```
-four51.app.controller('UserEditCtrl', ['$scope', '$location', '$sce', 'User', ‘Order’,
+four51.app.controller('UserEditCtrl', ['$scope', '$location', '$sce', 'User', 'Order',
 function ($scope, $location, $sce, User, Order) {
 ```
 
