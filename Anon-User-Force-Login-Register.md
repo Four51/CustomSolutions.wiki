@@ -23,7 +23,7 @@ four51.app.controller('UserEditCtrl', ['$scope', '$location', '$sce', 'User', â€
 function ($scope, $location, $sce, User, Order) {
 ```
 
-* Add right underneath line 47 ($scope.user.TempUsername = u.Username;) the following snippet for new registered user
+* Add right underneath line 47 (`$scope.user.TempUsername = u.Username;`) the following snippet for new registered user
 ```
 if($scope.currentOrder){
     $location.path("/checkout");
