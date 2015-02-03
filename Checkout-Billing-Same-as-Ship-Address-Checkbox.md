@@ -72,12 +72,12 @@ $scope.$on('shipChange', function() {
 
 #### partials/controls/orderBilling.html
 
-* Update the ng-show on line 22 as shown below
+* Update the ng-show on line 13 as shown below
 ```
 <div ng-show="billaddressform || (!currentOrder.BillAddressID && billaddresses.length == 0 && user.Permissions.contains('CreateBillToAddress'))">
 ```
 
-* Update the ng-hide on line 26 as shown below
+* Update the ng-hide on line 15 as shown below
 ```
 <div ng-hide="billaddressform || (!currentOrder.BillAddressID && billaddresses.length == 0 && user.Permissions.contains('CreateBillToAddress'))">
 ```
