@@ -34,4 +34,36 @@ User will have to create a new Product Detail Template and reference the directi
 <img ng-show="LineItem.Product.Type=='VariableText' && LineItem.Variant" id="451_img_prod_lg" class="product-image-large img-responsive" ng-src="{{LineItem.Variant.PreviewUrl || LineItem.Variant.LargeImageUrl || LineItem.Product.LargeImageUrl}}" imageonload />
 ```
 
+### Images
+_Thumbnail_
+* minimum of 300w x 300h, cropped to top, no white space *
+* All images should retain the same aspect ratio and height **
+* Minimum of 72dpi
+
+* If a product has multiple sides, use the cover image only for the thumbnail.
+* Additional detail can be provided via the large image. 
+
+_Large_
+* minimum of 500w x 500h, cropped to top, no white space *
+* Minimum of 72dpi
+
+Large - Front/back images 
+* crop left/right not top/bottom (the page will get too long) 
+* use product zoom if necessary
+
+Large - Multiple folds 
+* crop left to right 
+* use product zoom if necessary
+
+_Large - Product Zoom (replaces large image) _
+* For any large image with detail or multiple pages, product zoom should be considered. 
+* minimum of 1000w, cropped to top, no white space. 
+* Minimum of 72dpi. 
+
+>**Notes**
+* * white space can be added via css and shouldn't be added to the image for consistency. 
+** maintaining a consistent height and width for the thumbnail (i.e. category, product list views) is preferable to avoid additional css considerations. 
+
+
+***
 >**Note:** The current plugin code will only be officially "licensed" when using the domain "four51ordercloud.com". If using this on TEST/QA/STAGING, it will still work, but will show as an "unlicensed JetZoom Product". If a new domain needs to set up for this plugin, it can be done from Four51's Star Plugins Account.
