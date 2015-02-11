@@ -17,8 +17,8 @@ The following properties are available. (Default values are provided, but they c
 * tintClr : black (required)
 * tintOpcty: .025 (required)
 * fadeTm : 750 (required)
-* autoCircle: autoCircle _optional_
-* iZoom: iZoom _optional_
+* autoCircle: autoCircle (_optional_)
+* iZoom: iZoom (_optional_)
 
 #####VBOSS Product Setup
 You will need to do the following in addition to the normal setup if you are using product zoom with a VBOSS product.
