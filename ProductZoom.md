@@ -36,6 +36,8 @@ User will have to create a new Product Detail Template and reference the directi
 >**Note:** The current plugin code will only be officially "licensed" when using the domain "four51ordercloud.com". If using this on TEST/QA/STAGING, it will still work, but will show as an "unlicensed JetZoom Product". If a new domain needs to set up for this plugin, it can be done from Four51's Star Plugins Account.
 
 ***
+### Image Recommendations 
+
 ### Images
 #####Thumbnail
 * minimum of 300w x 300h, cropped to top, no white space (1)
