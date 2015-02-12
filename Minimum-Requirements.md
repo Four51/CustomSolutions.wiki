@@ -1,7 +1,5 @@
 ### General 
 
-##### Logo
-
 ##### Login
 The OrderCloud 2.0 default login background is 2000 x 1082 pixels (width x height). Any replacement image should be a minimum of this size for optimal results on larger size displays.
 
@@ -13,7 +11,6 @@ Determined by site width.
 * All images should retain the same aspect ratio and height (2)
 * Minimum of 72dpi
 * File name: Item # with "-C" at end of file name
-
 * If a product has multiple sides, use the cover image only for the thumbnail.
 * Additional detail can be provided via the large image
 
