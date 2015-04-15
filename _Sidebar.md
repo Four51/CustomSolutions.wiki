@@ -2,8 +2,6 @@
 * **Code Snippets**
  * [Selection Field Buttons](/Four51/CustomSolutions/wiki/Selection-Fields-as-Buttons/)
 * **Custom Solutions**
- * [Product Zoom](/Four51/CustomSolutions/wiki/ProductZoom/)
- * [Product Lightbox](/Four51/CustomSolutions/wiki/Product-Lightbox/)
  * [Product 360 View](/Four51/CustomSolutions/wiki/threeSixtyView/)
  * [Image Carousel](/Four51/CustomSolutions/wiki/Four51-Carousel/)
  * [Product Upsell *](/Four51/CustomSolutions/wiki/ProductUpsell/)
