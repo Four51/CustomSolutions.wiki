@@ -4,8 +4,6 @@
 * **Custom Solutions**
  * [Product 360 View](/Four51/CustomSolutions/wiki/threeSixtyView/)
  * [Image Carousel](/Four51/CustomSolutions/wiki/Four51-Carousel/)
- * [Product Upsell *](/Four51/CustomSolutions/wiki/ProductUpsell/)
- * [Product Wish List *](/Four51/CustomSolutions/wiki/ProductWishList/)
  * [Custom Image Selector](/Four51/CustomSolutions/wiki/Custom-Image-Selector/)
  * [Mini Cart *](/Four51/CustomSolutions/wiki/MiniCart/)
  * [Anchor Link Scroll *](/Four51/CustomSolutions/wiki/anchorLinkScroll/)
