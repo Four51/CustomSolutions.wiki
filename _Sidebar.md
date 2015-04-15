@@ -5,11 +5,8 @@
  * [Product 360 View](/Four51/CustomSolutions/wiki/threeSixtyView/)
  * [Image Carousel](/Four51/CustomSolutions/wiki/Four51-Carousel/)
  * [Custom Image Selector](/Four51/CustomSolutions/wiki/Custom-Image-Selector/)
- * [Mini Cart *](/Four51/CustomSolutions/wiki/MiniCart/)
- * [Anchor Link Scroll *](/Four51/CustomSolutions/wiki/anchorLinkScroll/)
  * [Back to Top Arrow](/Four51/CustomSolutions/wiki/backTopTopArrow/)
  * [List Carousel](/Four51/CustomSolutions/wiki/ListCarousel/)
- * [Mandrill Custom Email Integration *](/Four51/CustomSolutions/wiki/MandrillCustomEmailIntegration/)
 * **File Override Solutions**
  * [Directory Structure](/Four51/CustomSolutions/wiki/File-Override-Directory-Structure/)
  * [Anon User - Force Login/Register](/Four51/CustomSolutions/wiki/Anon-User-Force-Login-Register/)
