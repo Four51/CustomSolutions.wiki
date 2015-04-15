@@ -8,7 +8,6 @@
  * [Back to Top Arrow](/Four51/CustomSolutions/wiki/backTopTopArrow/)
  * [List Carousel](/Four51/CustomSolutions/wiki/ListCarousel/)
 * **File Override Solutions**
- * [Directory Structure](/Four51/CustomSolutions/wiki/File-Override-Directory-Structure/)
  * [Anon User - Force Login/Register](/Four51/CustomSolutions/wiki/Anon-User-Force-Login-Register/)
  * [Responsive Account Nav](/Four51/CustomSolutions/wiki/Responsive-Account-Nav/)
  * [Loading Indicator](/Four51/CustomSolutions/wiki/Loading-Indicator/)
