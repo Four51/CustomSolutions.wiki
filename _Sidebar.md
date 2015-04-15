@@ -6,7 +6,6 @@
  * [Image Carousel](/Four51/CustomSolutions/wiki/Four51-Carousel/)
  * [Product Upsell *](/Four51/CustomSolutions/wiki/ProductUpsell/)
  * [Product Wish List *](/Four51/CustomSolutions/wiki/ProductWishList/)
- * [Product Matrix *](/Four51/CustomSolutions/wiki/ProductMatrix/)
  * [Add To CartPreview](/Four51/CustomSolutions/wiki/addToCartPreview/)
  * [Custom Image Selector](/Four51/CustomSolutions/wiki/Custom-Image-Selector/)
  * [Mini Cart *](/Four51/CustomSolutions/wiki/MiniCart/)
