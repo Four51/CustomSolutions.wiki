@@ -1,32 +1,13 @@
 * [Home](/Four51/CustomSolutions/wiki/)
-* **Code Snippets**
- * [Selection Field Buttons](/Four51/CustomSolutions/wiki/Selection-Fields-as-Buttons/)
 * **Custom Solutions**
  * [Product 360 View](/Four51/CustomSolutions/wiki/threeSixtyView/)
- * [Image Carousel](/Four51/CustomSolutions/wiki/Four51-Carousel/)
- * [Custom Image Selector](/Four51/CustomSolutions/wiki/Custom-Image-Selector/)
- * [Back to Top Arrow](/Four51/CustomSolutions/wiki/backTopTopArrow/)
- * [List Carousel](/Four51/CustomSolutions/wiki/ListCarousel/)
 * **File Override Solutions**
  * [Anon User - Force Login/Register](/Four51/CustomSolutions/wiki/Anon-User-Force-Login-Register/)
- * [Responsive Account Nav](/Four51/CustomSolutions/wiki/Responsive-Account-Nav/)
- * [Loading Indicator](/Four51/CustomSolutions/wiki/Loading-Indicator/)
- * [Hide AutoID Field](/Four51/CustomSolutions/wiki/Hide-AutoID-Field/)
- * [IE5-IE9 Upgrade Splash View](/Four51/CustomSolutions/wiki/IE-Upgrade-Splash/)
- * [Hide Category Tree](/Four51/CustomSolutions/wiki/Hide-Category-Tree/)
- * [Hide Category View Subcategories](/Four51/CustomSolutions/wiki/Hide-CategoryView-Subcategories/)
- * [Add Category Description to Category View](/Four51/CustomSolutions/wiki/Add-Category-Description-to-Category-View/)
- * [Only show subcategories on main category (not products)](/Four51/CustomSolutions/wiki/MainCategory-ShowOnlySubcategories/)
- * [Hide Category on Catalog](/Four51/CustomSolutions/wiki/Hide-Category-on-Catalog/)
- * [Hide Subcategories in Category Tree](/Four51/CustomSolutions/wiki/Hide-Subcategories-in-Category-Tree/)
  * [Checkout/Billing - Default Bill Address](/Four51/CustomSolutions/wiki/Checkout-Billing-Default-Bill-Address/)
  * [Checkout/Billing - Default Bill Address from Ship Address](/Four51/CustomSolutions/wiki/Checkout-Billing-Default-Bill-Address-from-Ship-Address/)
  * [Checkout/Shipping - Same Address for Billing](/Four51/CustomSolutions/wiki/Checkout-Shipping-Same-Address-for-Billing/)
  * [Checkout/Billing - Same as Ship Address checkbox](/Four51/CustomSolutions/wiki/Checkout-Billing-Same-as-Ship-Address-Checkbox/)
  * [Checkout/Shipping - Include Actual Ship Rates in Ship Method](/Four51/CustomSolutions/wiki/Checkout-Shipping-Include-Actual-Ship-Rates-in-Ship-Method/)
-* **Product Detail Templates**
-* **Spec Forms**
- * [Variant Spec Phone Formatting](/Four51/CustomSolutions/wiki/Variant-Spec-Phone-Formatting/)
 * **Image Specifications**
  * [Overview *](/Four51/CustomSolutions/wiki/Overview/)
  * [Understanding Graphic Types](/Four51/CustomSolutions/wiki/Understanding-Graphic-Types/)
