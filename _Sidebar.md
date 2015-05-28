@@ -15,9 +15,3 @@
  * [High Resolution Displays] (/Four51/CustomSolutions/wiki/High-Resolution-Displays/)
  * [Standard vs Hi-Res Displays] (/Four51/CustomSolutions/wiki/Comparing-Display-Resolution/)
  * [Determining your Audience] (/Four51/CustomSolutions/wiki/Determining-Your-Audience/)
-* **Managing Images in OrderCloud 2.0**
- * [SSL, Hotlinking, and Mixed Content] (/Four51/CustomSolutions/wiki/Mixed-Content/)
- * [Custom User Fields *] (/Four51/CustomSolutions/wiki/Custom-User-Fields/)
- * [Product Static Spec Fields *] (/Four51/CustomSolutions/wiki/Product-Static-Spec-Fields/)
- * [Themes *] (/Four51/CustomSolutions/wiki/Themes/)
- * [Minimum Requirements *] (/Four51/CustomSolutions/wiki/Minimum-Requirements/)
