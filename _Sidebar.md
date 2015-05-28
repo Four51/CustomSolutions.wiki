@@ -1,6 +1,4 @@
 * [Home](/Four51/CustomSolutions/wiki/)
-* **Custom Solutions**
- * [Product 360 View](/Four51/CustomSolutions/wiki/threeSixtyView/)
 * **File Override Solutions**
  * [Anon User - Force Login/Register](/Four51/CustomSolutions/wiki/Anon-User-Force-Login-Register/)
  * [Checkout/Billing - Default Bill Address](/Four51/CustomSolutions/wiki/Checkout-Billing-Default-Bill-Address/)
